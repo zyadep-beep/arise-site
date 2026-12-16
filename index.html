@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ARISE — AI Automation for Any Business</title>
-<meta name="description" content="ARISE builds AI automation for any business across Kuwait and the Gulf: WhatsApp AI agents, booking, lead capture, reminders and analytics.">
-<meta property="og:title" content="ARISE — AI Automation for Any Business">
+<title>Ryselle — AI Automation for Any Business</title>
+<meta name="description" content="Ryselle builds AI automation for any business across Kuwait and the Gulf: WhatsApp AI agents, booking, lead capture, reminders and analytics.">
+<meta property="og:title" content="Ryselle — AI Automation for Any Business">
 <meta property="og:description" content="WhatsApp AI agents, booking, lead capture, reminders and analytics for businesses in Kuwait and the Gulf.">
 <meta name="theme-color" content="#07070a">
 <link rel="icon" href="logo.png?v=2" type="image/png">
@@ -30,14 +30,17 @@ img.mark{mix-blend-mode:screen}
 .progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--gold),var(--red2));transform:scaleX(0);transform-origin:0 50%;z-index:200}
 .loader{position:fixed;inset:0;background:#000;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
 .loader .mark{width:96px;height:96px}
-.loader .lt{font-size:clamp(46px,9vw,100px);font-weight:700;letter-spacing:.18em;display:flex;overflow:hidden;color:var(--gold);direction:ltr}
-.loader .lt span{display:inline-block}
+.loader .lt{font-size:clamp(46px,9vw,100px);font-weight:600;letter-spacing:.04em;display:flex;overflow:hidden;color:var(--gold);direction:ltr;padding:.08em .06em .3em}
+.loader .lt span{display:inline-block;font-family:var(--serif);font-style:italic;background:linear-gradient(100deg,#f4dd9a 0%,#d4af37 22%,#e6a48a 48%,#b37aa8 74%,#8f86d9 100%);background-size:700% 100%;background-position:calc(var(--i)*100%/6) 50%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-inline:.02em}
 .loader .bar{width:220px;height:2px;background:rgba(255,255,255,.1);overflow:hidden}
 .loader .bar i{display:block;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:0 50%}
 nav.top{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 0;backdrop-filter:blur(14px);background:rgba(7,7,10,.6);border-bottom:1px solid rgba(140,29,38,.38)}
 nav.top .wrap{display:flex;align-items:center;justify-content:space-between;direction:ltr;gap:16px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.22em;font-size:20px;color:var(--gold)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.02em;font-size:22px;color:var(--gold)}
 .logo b{color:var(--ink)}
+.logo .wm{font-family:var(--serif);font-style:italic;font-size:1.22em;line-height:1.1;padding:0 .06em .08em;background:linear-gradient(100deg,#f4dd9a 0%,#d4af37 20%,#e6a48a 42%,#b37aa8 66%,#8f86d9 84%,#f4dd9a 100%);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rySheen 9s ease-in-out infinite}
+@keyframes rySheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(prefers-reduced-motion:reduce){.logo .wm{animation:none}}
 .links{display:flex;gap:30px;font-size:14px;color:var(--mut)}
 .links a{position:relative;transition:color .3s}
 .links a:after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .4s}
@@ -219,7 +222,7 @@ html[lang=ar] .eyebrow,html[lang=ar] .fld label,html[lang=ar] .panel h4{text-tra
 html[lang=ar] .choice:hover{transform:translateX(-4px)}
 html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var(--sans);font-weight:700}
 @media(max-width:980px){.grid4,.results{grid-template-columns:repeat(2,1fr)}.demo,.bk-grid{grid-template-columns:1fr}.bk-grid{gap:36px}.panel{position:static}.links{display:none}}
-@media(max-width:560px){section{padding:84px 0}.grid4,.results{grid-template-columns:1fr}.phone{height:640px}.stats{gap:30px}.kpis b{font-size:22px}.logo .wm{display:none}.bk-card{padding:24px}.langbtn{padding:8px 14px;min-width:52px}nav.top .btn{padding:9px 14px;font-size:13px}.navr{gap:8px}}
+@media(max-width:560px){section{padding:84px 0}.grid4,.results{grid-template-columns:1fr}.phone{height:640px}.stats{gap:30px}.kpis b{font-size:22px}.logo .wm{font-size:1.1em}nav.top .logo .wm{max-width:96px;overflow:hidden}.bk-card{padding:24px}.langbtn{padding:8px 14px;min-width:52px}nav.top .btn{padding:9px 14px;font-size:13px}.navr{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -231,10 +234,10 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 <div class="cur"></div><div class="cur-r"></div>
 <div class="toast" id="toast"></div>
 
-<div class="loader"><svg class="mark"><use href="#mk"/></svg><div class="lt"><span>A</span><span>R</span><span>I</span><span>S</span><span>E</span></div><div class="bar"><i></i></div></div>
+<div class="loader"><svg class="mark"><use href="#mk"/></svg><div class="lt"><span style="--i:0">R</span><span style="--i:1">y</span><span style="--i:2">s</span><span style="--i:3">e</span><span style="--i:4">l</span><span style="--i:5">l</span><span style="--i:6">e</span></div><div class="bar"><i></i></div></div>
 
 <nav class="top"><div class="wrap">
-  <a href="#top" class="logo"><svg class="mark"><use href="#mk"/></svg><span class="wm">ARI<b>S</b>E</span></a>
+  <a href="#top" class="logo"><svg class="mark"><use href="#mk"/></svg><span class="wm">Ryselle</span></a>
   <div class="links"><a href="#services" data-i="nSvc">Services</a><a href="#demo" data-i="nDemo">Live Demo</a><a href="#process" data-i="nProc">Process</a><a href="#results" data-i="nRes">Results</a></div>
   <div class="navr">
     <button class="langbtn" id="lang" type="button">عربي</button>
@@ -318,7 +321,7 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 </div></section>
 
 <section id="results" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
-  <span class="eyebrow" data-i="rsEye">The ARISE standard</span>
+  <span class="eyebrow" data-i="rsEye">The Ryselle standard</span>
   <h2 class="rv" data-i="rsH"></h2>
   <div class="results">
     <div class="res rv"><b dir="ltr"><i data-count="24">0</i></b><span data-i="r1"></span></div>
@@ -376,7 +379,7 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
   </div></section>
 </main>
 
-<footer><div class="wrap"><a href="#top" class="logo"><svg class="mark"><use href="#mk"/></svg><span class="wm">ARI<b>S</b>E</span></a><span data-i="foot"></span><span dir="ltr"><span class="js-phone"></span> · <span class="js-email"></span></span><span>© 2026 ARISE</span></div></footer>
+<footer><div class="wrap"><a href="#top" class="logo"><svg class="mark"><use href="#mk"/></svg><span class="wm">Ryselle</span></a><span data-i="foot"></span><span dir="ltr"><span class="js-phone"></span> · <span class="js-email"></span></span><span>© 2026 Ryselle</span></div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -406,19 +409,19 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
   $$('a.js-tel').forEach(a=>a.href='tel:'+tel);
   $$('a.js-mail').forEach(a=>a.href='mailto:'+CONFIG.email);
   $('#proceed').href=CONFIG.calendar;
-  if(CONFIG.logoUrl){const pre=new Image();pre.onload=()=>$$('svg.mark').forEach(s=>{const i=document.createElement('img');i.className=s.getAttribute('class');i.src=CONFIG.logoUrl;i.alt='ARISE';s.replaceWith(i)});pre.src=CONFIG.logoUrl}
+  if(CONFIG.logoUrl){const pre=new Image();pre.onload=()=>$$('svg.mark').forEach(s=>{const i=document.createElement('img');i.className=s.getAttribute('class');i.src=CONFIG.logoUrl;i.alt='Ryselle';s.replaceWith(i)});pre.src=CONFIG.logoUrl}
 })();
 
 const D={
 nSvc:['Services','الخدمات'],nDemo:['Live Demo','عرض تجريبي'],nProc:['Process','طريقة العمل'],nRes:['Results','النتائج'],nBook:['Schedule a call','احجز مكالمة'],
 pill:['AI automation for Kuwait &amp; the Gulf','أتمتة بالذكاء الاصطناعي للكويت والخليج'],
 h1a:['AI that runs','ذكاء اصطناعي يدير'],h1b:['your business','عملك'],h1c:['while you <em>sleep.</em>','وأنت <em>نائم.</em>'],
-hlead:['ARISE builds WhatsApp AI agents, booking systems and lead engines for any business. Arabic and English. Replies in seconds. Live 24/7.','تبني ARISE وكلاء ذكاء اصطناعي على واتساب وأنظمة حجز ومحركات عملاء محتملين لأي نشاط تجاري. بالعربية والإنجليزية. ردود خلال ثوانٍ. تعمل على مدار الساعة.'],
+hlead:['Ryselle builds WhatsApp AI agents, booking systems and lead engines for any business. Arabic and English. Replies in seconds. Live 24/7.','تبني Ryselle وكلاء ذكاء اصطناعي على واتساب وأنظمة حجز ومحركات عملاء محتملين لأي نشاط تجاري. بالعربية والإنجليزية. ردود خلال ثوانٍ. تعمل على مدار الساعة.'],
 bDemo:['Try the live demo →','جرّب العرض التجريبي ←'],bSvc:['See what we automate','اكتشف ما نقوم بأتمتته'],
 st1:['HOURS A DAY, 7 DAYS A WEEK','ساعة يومياً، 7 أيام في الأسبوع'],st2:['LEAD RESPONSE TIME','زمن الرد على العميل المحتمل'],st3:['LANGUAGES: AR + EN','لغتان: العربية + الإنجليزية'],sec:['s','ث'],
 m0:['WhatsApp AI Agents','وكلاء واتساب بالذكاء الاصطناعي'],m1:['Booking','الحجوزات'],m2:['Lead Capture','جمع العملاء المحتملين'],m3:['CRM','إدارة العملاء'],m4:['Reminders','التذكيرات'],m5:['Invoicing','الفواتير'],m6:['Analytics','التحليلات'],m7:['Any Business','لأي نشاط تجاري'],
 svEye:['What we automate','ما نقوم بأتمتته'],svH:['One system. <em>Every repetitive task</em> gone.','نظام واحد. <em>كل مهمة متكررة</em> تختفي.'],
-svLead:['Your team stops answering the same questions and chasing the same follow-ups. ARISE handles it, and every action is logged.','يتوقف فريقك عن الإجابة على نفس الأسئلة وملاحقة نفس المتابعات. تتولى ARISE ذلك، ويتم تسجيل كل إجراء.'],
+svLead:['Your team stops answering the same questions and chasing the same follow-ups. Ryselle handles it, and every action is logged.','يتوقف فريقك عن الإجابة على نفس الأسئلة وملاحقة نفس المتابعات. تتولى Ryselle ذلك، ويتم تسجيل كل إجراء.'],
 s0t:['AI Auto-Reply','رد آلي بالذكاء الاصطناعي'],s0d:['Instant WhatsApp and SMS replies in Arabic and English, trained on your business.','ردود فورية على واتساب والرسائل النصية بالعربية والإنجليزية، مدرّبة على نشاطك.'],
 s1t:['Appointment Booking','حجز المواعيد'],s1d:['Customers book, change and cancel themselves, synced with your calendar.','يحجز العملاء ويعدّلون ويلغون بأنفسهم، مع مزامنة تقويمك.'],
 s2t:['Customer Records','سجلات العملاء'],s2d:['Every conversation becomes a clean record in your CRM, with no manual entry.','كل محادثة تصبح سجلاً منظماً في نظام إدارة العملاء دون إدخال يدوي.'],
@@ -428,7 +431,7 @@ s5t:['Staff Scheduling','جدولة الموظفين'],s5d:['Shifts and workload
 s6t:['Inventory','المخزون'],s6d:['Stock levels update with every order, with alerts before you run out.','يتحدث المخزون مع كل طلب مع تنبيهات قبل النفاد.'],
 s7t:['Analytics','التحليلات'],s7d:['See leads, bookings and revenue in one live dashboard.','شاهد العملاء المحتملين والحجوزات والإيرادات في لوحة واحدة مباشرة.'],
 dmEye:['Live demo','عرض تجريبي مباشر'],dmH:['Pick your industry. <em>Watch it work.</em>','اختر مجالك. <em>وشاهده يعمل.</em>'],
-dmLead:['These are three example industries. ARISE builds the same kind of system for any business. Choose one, then talk to the AI like a real customer. Tap a suggested reply or type your own message, and the panel beside the chat shows the automations firing behind each answer.','هذه ثلاثة مجالات كأمثلة. تبني ARISE النظام نفسه لأي نشاط تجاري. اختر واحداً ثم تحدث مع الذكاء الاصطناعي كأنك عميل حقيقي. اضغط على رد مقترح أو اكتب رسالتك، وستظهر في اللوحة بجانب المحادثة الأتمتة التي تعمل خلف كل إجابة.'],
+dmLead:['These are three example industries. Ryselle builds the same kind of system for any business. Choose one, then talk to the AI like a real customer. Tap a suggested reply or type your own message, and the panel beside the chat shows the automations firing behind each answer.','هذه ثلاثة مجالات كأمثلة. تبني Ryselle النظام نفسه لأي نشاط تجاري. اختر واحداً ثم تحدث مع الذكاء الاصطناعي كأنك عميل حقيقي. اضغط على رد مقترح أو اكتب رسالتك، وستظهر في اللوحة بجانب المحادثة الأتمتة التي تعمل خلف كل إجابة.'],
 tabC:['Clinics','العيادات'],tabE:['Real Estate','العقارات'],tabS:['E-commerce','التجارة الإلكترونية'],
 online:['● online · AI assistant','● متصل · مساعد ذكي'],restart:['↺ Restart','↺ إعادة'],ph:['Type your own message…','اكتب رسالتك…'],
 pnH:['Behind the scenes','خلف الكواليس'],pnP:['Every reply triggers real automation: bookings, CRM records, reminders and alerts.','كل رد يشغّل أتمتة حقيقية: حجوزات وسجلات عملاء وتذكيرات وتنبيهات.'],
@@ -439,7 +442,7 @@ p1t:['Audit','التدقيق'],p1d:['We map where you lose time and money: misse
 p2t:['Build','البناء'],p2d:['We design your AI agent, booking flow and CRM pipeline around your services, tone and languages, then connect everything to your tools.','نصمم وكيل الذكاء الاصطناعي ومسار الحجز وخط إدارة العملاء حول خدماتك ونبرتك ولغاتك، ثم نربط كل شيء بأدواتك.'],
 p3t:['Launch','الإطلاق'],p3d:['We test with real conversations, train your team in an hour, and go live on WhatsApp, SMS and your website.','نختبر بمحادثات حقيقية، وندرب فريقك خلال ساعة، ثم نبدأ العمل على واتساب والرسائل النصية وموقعك.'],
 p4t:['Optimize','التحسين'],p4d:['We review conversations and analytics every month, then tune replies and flows so results keep improving.','نراجع المحادثات والتحليلات شهرياً ثم نضبط الردود والمسارات لتستمر النتائج بالتحسن.'],
-rsEye:['The ARISE standard','معيار ARISE'],rsH:['Built to <em>never miss</em> a customer.','مصمم كي <em>لا يفوتك</em> أي عميل.'],
+rsEye:['The Ryselle standard','معيار Ryselle'],rsH:['Built to <em>never miss</em> a customer.','مصمم كي <em>لا يفوتك</em> أي عميل.'],
 r1:['hours a day, 7 days a week','ساعة في اليوم، 7 أيام في الأسبوع'],r2:['seconds to respond to a new lead','ثانية للرد على عميل جديد'],r3:['messages left on read','رسائل متروكة دون رد'],r4:['% of actions logged and visible','% من الإجراءات مسجلة وظاهرة'],
 ctEye:["Let's talk",'لنتحدث'],ctH:['Ready to <em>rise</em> above the busywork?','جاهز لتتجاوز <em>العمل الروتيني؟</em>'],ctLead:["Book a free call and we'll show you exactly what we would automate in your business.",'احجز مكالمة مجانية وسنريك بالضبط ما الذي سنقوم بأتمتته في عملك.'],ctBtn:['Schedule a call →','احجز مكالمة ←'],
 cCall:['Call us','اتصل بنا'],cMail:['Email','البريد الإلكتروني'],
@@ -608,7 +611,7 @@ function applyLang(){
   $$('[data-i]').forEach(el=>{const v=DICT[lang][el.dataset.i];if(v!=null)el.innerHTML=v});
   $$('[data-ph]').forEach(el=>el.placeholder=DICT[lang][el.dataset.ph]);
   $('#lang').textContent=lang==='ar'?'EN':'عربي';$('#lang').setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل إلى العربية');
-  document.title=lang==='ar'?'ARISE — أتمتة بالذكاء الاصطناعي لأي نشاط تجاري':'ARISE — AI Automation for Any Business';
+  document.title=lang==='ar'?'Ryselle — أتمتة بالذكاء الاصطناعي لأي نشاط تجاري':'Ryselle — AI Automation for Any Business';
   const n=NAMES[cur];$('#pname').textContent=lang==='ar'?n[1]:n[0];$('#av').textContent=lang==='ar'?n[3]:n[2];
   if(thxName)$('#thx').textContent=lang==='ar'?`شكراً لك، ${thxName}!`:`Thank you, ${thxName}!`;
 }
