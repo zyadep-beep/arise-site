@@ -1,2 +1,2 @@
-# arise-site
-ARISE - AI automation website
+# Ryselle
+Ryselle - AI automation website
