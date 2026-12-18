@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ryselle — AI Automation for Any Business</title>
-<meta name="description" content="Ryselle builds AI automation for any business across Kuwait and the Gulf: WhatsApp AI agents, booking, lead capture, reminders and analytics.">
-<meta property="og:title" content="Ryselle — AI Automation for Any Business">
-<meta property="og:description" content="WhatsApp AI agents, booking, lead capture, reminders and analytics for businesses in Kuwait and the Gulf.">
+<title>Ryselle — Business Performance Partner</title>
+<meta name="description" content="Ryselle helps businesses in Kuwait and the Gulf capture more leads, respond faster, book more appointments and cut manual work, so they earn more and spend less time on routine tasks.">
+<meta property="og:title" content="Ryselle — Business Performance Partner">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://zyadep-beep.github.io/arise-site/logo.png">
+<meta property="og:description" content="More leads captured, faster replies, fewer manual tasks. Business systems for companies in Kuwait and the Gulf.">
 <meta name="theme-color" content="#07070a">
 <link rel="icon" href="logo.png?v=2" type="image/png">
 <style>
@@ -19,11 +21,11 @@ a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 b i{font-style:normal}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-section{padding:120px 0;position:relative}
+section{padding:140px 0;position:relative}
 em{font-family:var(--serif);font-style:italic;font-weight:400;background:linear-gradient(120deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
 h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.05}
 h2{font-size:clamp(34px,5vw,60px);margin-bottom:18px}
-.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:block;font-family:ui-monospace,Menlo,monospace}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:block;font-family:var(--sans)}
 .lead{color:var(--mut);font-size:18px;max-width:620px}
 .mark{width:34px;height:34px;display:block;flex:none;object-fit:contain}
 img.mark{mix-blend-mode:screen}
@@ -50,17 +52,13 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;dire
 .langbtn:hover{border-color:var(--gold);background:rgba(212,175,55,.1)}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:99px;font-weight:600;font-size:15px;position:relative;overflow:hidden;transition:box-shadow .4s;font-family:inherit}
 .btn.gold{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#111}
-.btn.gold:hover{box-shadow:0 0 40px rgba(212,175,55,.45)}
+.btn.gold:hover{box-shadow:0 10px 28px -12px rgba(212,175,55,.55)}
 .btn.ghost{border:1px solid var(--line);color:var(--ink)}
 .btn.ghost:hover{border-color:var(--gold);background:rgba(212,175,55,.08)}
 .btn:disabled{opacity:.6;pointer-events:none}
-.hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:140px 0 90px;position:relative}
-#bg{position:absolute;inset:0;z-index:0}
-.orb{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0}
-.orb1{width:520px;height:520px;background:rgba(212,175,55,.22);top:-120px;right:-100px}
-.orb2{width:440px;height:440px;background:rgba(140,29,38,.4);bottom:-140px;left:-120px}
+.hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:140px 0 90px;position:relative;background:radial-gradient(900px 480px at 90% 0,rgba(212,175,55,.05),transparent 70%)}
 .hero .content{position:relative;z-index:2}
-.hero h1{font-size:clamp(44px,8.2vw,112px);margin:10px 0 28px}
+.hero h1{font-size:clamp(38px,7vw,96px);margin:10px 0 28px}
 .line{display:block;overflow:hidden;padding:.04em 0 .1em}
 .wi{display:inline-block}
 .hero .lead{font-size:clamp(17px,2vw,21px);margin-bottom:38px}
@@ -86,12 +84,12 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;dire
 .card .ic svg,.ic2 svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .card h3{font-size:19px;margin-bottom:10px;letter-spacing:-.01em}
 .card p{color:var(--mut);font-size:14.5px}
-#demo{background:radial-gradient(900px 400px at 50% 0,rgba(212,175,55,.08),transparent 70%),radial-gradient(700px 420px at 0% 100%,rgba(140,29,38,.16),transparent 70%),var(--bg2);border-block:1px solid var(--line)}
+#demo{background:var(--bg2);border-block:1px solid var(--line)}
 .tabs{display:flex;gap:12px;margin:40px 0 30px;flex-wrap:wrap}
 .tab{display:flex;align-items:center;gap:12px;padding:14px 24px;border-radius:99px;border:1px solid rgba(255,255,255,.1);color:var(--mut);transition:.35s;font-weight:600}
 .tab span:first-child{font-size:20px}
 .tab:hover{border-color:var(--gold);color:var(--ink)}
-.tab.on{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#111;border-color:transparent;box-shadow:0 0 36px rgba(212,175,55,.3)}
+.tab.on{background:linear-gradient(120deg,var(--gold),var(--gold2));color:#111;border-color:transparent}
 .demo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
 .phone{background:#0b0b0f;border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;height:680px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .phead{display:flex;align-items:center;gap:14px;padding:16px 20px;background:#13131a;border-bottom:1px solid rgba(255,255,255,.06)}
@@ -137,11 +135,11 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;dire
 #ask input:focus{border-color:var(--gold)}
 #ask button{width:42px;height:42px;border-radius:50%;background:var(--gold);color:#111;font-weight:700;font-size:18px;flex:none}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;position:sticky;top:100px}
-.panel h4{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-family:ui-monospace,Menlo,monospace}
+.panel h4{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-family:var(--sans)}
 .panel>p{color:var(--mut);font-size:14px;margin-bottom:20px}
 #log{list-style:none;display:flex;flex-direction:column;gap:8px;min-height:300px;align-content:flex-start}
 #log li{display:flex;gap:12px;font-size:13.5px;padding:10px 14px;border-radius:12px;background:#0b0b0f;border:1px solid rgba(255,255,255,.05);animation:slide .5s both}
-#log li time{color:var(--mut);font-family:ui-monospace,Menlo,monospace;font-size:11.5px;padding-top:2px;flex:none;direction:ltr}
+#log li time{color:var(--mut);font-family:var(--sans);font-size:11.5px;padding-top:2px;flex:none;direction:ltr}
 #log li.ok:before{content:"✓";color:#3ddc84;font-weight:700}
 #log li.in:before{content:"→";color:var(--gold)}
 @keyframes slide{from{opacity:0;transform:translateX(24px)}}
@@ -154,8 +152,8 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;dire
 .pline i{display:block;width:100%;height:100%;background:linear-gradient(var(--gold),var(--gold2));transform:scaleY(0);transform-origin:top}
 .step{position:relative;opacity:.35;transition:opacity .6s}
 .step.on{opacity:1}
-.step:before{content:attr(data-n);position:absolute;inset-inline-start:-60px;top:0;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid #333;display:grid;place-items:center;font-size:13px;font-family:ui-monospace,Menlo,monospace;color:var(--mut);transition:.5s}
-.step.on:before{border-color:var(--gold);color:#111;background:var(--gold);box-shadow:0 0 30px rgba(212,175,55,.5)}
+.step:before{content:attr(data-n);position:absolute;inset-inline-start:-60px;top:0;width:40px;height:40px;border-radius:50%;background:var(--bg);border:2px solid #333;display:grid;place-items:center;font-size:13px;font-family:var(--sans);color:var(--mut);transition:.5s}
+.step.on:before{border-color:var(--gold);color:#111;background:var(--gold)}
 .step h3{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
 .step p{color:var(--mut);max-width:560px}
 .results{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
@@ -166,7 +164,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;dire
 .cta h2{font-size:clamp(40px,7vw,96px);max-width:960px;margin:0 auto 24px}
 .cta .lead{margin:0 auto 40px}
 .cta .actions{justify-content:center}
-.cta:before{content:"";position:absolute;width:900px;height:700px;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 62% 50%,rgba(212,175,55,.16),transparent 62%),radial-gradient(circle at 30% 60%,rgba(140,29,38,.26),transparent 60%);pointer-events:none}
+.cta:before{content:"";position:absolute;width:900px;height:700px;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 62% 50%,rgba(212,175,55,.06),transparent 62%),radial-gradient(circle at 30% 60%,rgba(140,29,38,.12),transparent 60%);pointer-events:none}
 .cta .wrap{position:relative}
 .contact{display:flex;flex-direction:column;gap:14px;margin-top:30px}
 .cta .contact{flex-direction:row;justify-content:center;flex-wrap:wrap;margin-top:34px}
@@ -187,8 +185,8 @@ footer .logo{font-size:16px}footer .mark{width:28px;height:28px}
 @media(hover:hover) and (pointer:fine){.cur,.cur-r{display:block}body.hascur,body.hascur *{cursor:none!important}}
 #bookpage{display:none}
 .bk{padding:150px 0 100px;min-height:100vh;position:relative;overflow:hidden}
-.bk:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:rgba(140,29,38,.28);filter:blur(100px);top:-100px;left:-150px;pointer-events:none}
-.bk:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(212,175,55,.14);filter:blur(100px);bottom:-120px;right:-100px;pointer-events:none}
+.bk:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:rgba(140,29,38,.1);filter:blur(100px);top:-100px;left:-150px;pointer-events:none}
+.bk:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(212,175,55,.05);filter:blur(100px);bottom:-120px;right:-100px;pointer-events:none}
 .bk .wrap{position:relative;z-index:1}
 .back{display:inline-block;color:var(--mut);font-size:14px;margin-bottom:34px;transition:color .3s}
 .back:hover{color:var(--gold)}
@@ -196,12 +194,12 @@ footer .logo{font-size:16px}footer .mark{width:28px;height:28px}
 .bk h1{font-size:clamp(38px,5.4vw,68px);margin-bottom:20px}
 .steps2{display:flex;gap:26px;margin:32px 0 6px;list-style:none;flex-wrap:wrap}
 .steps2 li{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:14px;transition:color .4s}
-.steps2 b{width:34px;height:34px;border-radius:50%;border:2px solid #333;display:grid;place-items:center;font-size:13px;font-family:ui-monospace,Menlo,monospace;transition:.5s}
+.steps2 b{width:34px;height:34px;border-radius:50%;border:2px solid #333;display:grid;place-items:center;font-size:13px;font-family:var(--sans);transition:.5s}
 .steps2 li.on{color:var(--ink)}
-.steps2 li.on b{background:var(--gold);color:#111;border-color:var(--gold);box-shadow:0 0 24px rgba(212,175,55,.45)}
+.steps2 li.on b{background:var(--gold);color:#111;border-color:var(--gold)}
 .bk-card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .fld{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
-.fld label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-family:ui-monospace,Menlo,monospace}
+.fld label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-family:var(--sans)}
 .fld label small{color:var(--mut);letter-spacing:.04em;text-transform:none;font-family:var(--sans)}
 .fld input,.fld textarea{background:#0b0b0f;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px 16px;color:var(--ink);font:inherit;font-size:15px;outline:none;transition:.3s;width:100%}
 .fld textarea{resize:vertical;min-height:110px}
@@ -221,6 +219,28 @@ html[lang=ar] .line{padding:.12em 0 .2em}
 html[lang=ar] .eyebrow,html[lang=ar] .fld label,html[lang=ar] .panel h4{text-transform:none;font-family:inherit}
 html[lang=ar] .choice:hover{transform:translateX(-4px)}
 html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var(--sans);font-weight:700}
+
+.flow{display:flex;flex-wrap:wrap;list-style:none;margin-top:72px;padding-top:24px;border-top:1px solid var(--line);max-width:960px}
+.flow li{flex:1 1 140px;position:relative;padding-inline-end:18px;margin-bottom:14px;font-size:14px}
+.flow li:before{content:"";position:absolute;top:-29px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.flow li b{display:block;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:600;margin-bottom:6px}
+.flow li span{color:var(--ink)}
+.outs{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:64px}
+.out4{border-top:1px solid var(--gold);padding-top:26px}
+.out4>span{display:block;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-bottom:18px}
+.out4 h3{font-size:24px;line-height:1.2;margin-bottom:12px}
+.out4 p{color:var(--mut);font-size:15px}
+.sols{margin-top:64px;border-bottom:1px solid var(--line)}
+.sol{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:36px;padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.sol h3{font-size:22px;line-height:1.25;display:flex;gap:16px;align-items:baseline}
+.sol h3 i{font-style:normal;font-size:12px;letter-spacing:.16em;color:var(--gold);font-weight:600}
+.sol small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.sol p{color:var(--mut);font-size:14.5px}
+.sol .res-o p{color:var(--ink)}
+html[lang=ar] .sol small{text-transform:none}
+.hero .lead{max-width:680px}
+@media(max-width:980px){.outs{grid-template-columns:repeat(2,1fr)}.sol{grid-template-columns:1fr;gap:18px;padding:30px 0}}
+@media(max-width:560px){.outs{grid-template-columns:1fr;gap:30px}.flow{margin-top:56px}}
 @media(max-width:980px){.grid4,.results{grid-template-columns:repeat(2,1fr)}.demo,.bk-grid{grid-template-columns:1fr}.bk-grid{gap:36px}.panel{position:static}.links{display:none}}
 @media(max-width:560px){section{padding:84px 0}.grid4,.results{grid-template-columns:1fr}.phone{height:640px}.stats{gap:30px}.kpis b{font-size:22px}.logo .wm{font-size:1.1em}nav.top .logo .wm{max-width:96px;overflow:hidden}.bk-card{padding:24px}.langbtn{padding:8px 14px;min-width:52px}nav.top .btn{padding:9px 14px;font-size:13px}.navr{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -238,7 +258,7 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 
 <nav class="top"><div class="wrap">
   <a href="#top" class="logo"><svg class="mark"><use href="#mk"/></svg><span class="wm">Ryselle</span></a>
-  <div class="links"><a href="#services" data-i="nSvc">Services</a><a href="#demo" data-i="nDemo">Live Demo</a><a href="#process" data-i="nProc">Process</a><a href="#results" data-i="nRes">Results</a></div>
+  <div class="links"><a href="#outcomes" data-i="nOut">Outcomes</a><a href="#services" data-i="nSvc">Solutions</a><a href="#demo" data-i="nDemo">How it works</a><a href="#process" data-i="nProc">Approach</a></div>
   <div class="navr">
     <button class="langbtn" id="lang" type="button">عربي</button>
     <a href="#book" data-book class="btn gold mag" style="padding:10px 22px;font-size:14px" data-i="nBook">Schedule a call</a>
@@ -247,39 +267,40 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 
 <div id="home">
 <header class="hero" id="top">
-  <canvas id="bg"></canvas><div class="orb orb1"></div><div class="orb orb2"></div>
   <div class="wrap content">
-    <span class="pill fade" data-i="pill">AI automation for Kuwait &amp; the Gulf</span>
+    <span class="pill fade" data-i="pill">Business performance partner · Kuwait &amp; the Gulf</span>
     <h1>
-      <span class="line"><span class="wi" data-i="h1a">AI that runs</span></span>
-      <span class="line"><span class="wi" data-i="h1b">your business</span></span>
-      <span class="line"><span class="wi" data-i="h1c">while you <em>sleep.</em></span></span>
+      <span class="line"><span class="wi" data-i="h1a">Turn missed</span></span>
+      <span class="line"><span class="wi" data-i="h1b">opportunities</span></span>
+      <span class="line"><span class="wi" data-i="h1c">into <em>revenue.</em></span></span>
     </h1>
     <p class="lead fade" data-i="hlead"></p>
     <div class="actions fade">
-      <a href="#demo" class="btn gold mag" data-i="bDemo">Try the live demo →</a>
-      <a href="#services" class="btn ghost mag" data-i="bSvc">See what we automate</a>
+      <a href="#book" data-book class="btn gold mag" data-i="bTalk">Discuss your business →</a>
+      <a href="#demo" class="btn ghost mag" data-i="bSee">See how it works</a>
     </div>
-    <div class="stats fade">
-      <div class="stat"><b dir="ltr"><i data-count="24">0</i></b><span data-i="st1"></span></div>
-      <div class="stat"><b dir="ltr">&lt;<i data-count="60">0</i><i data-i="sec">s</i></b><span data-i="st2"></span></div>
-      <div class="stat"><b dir="ltr"><i data-count="2">0</i></b><span data-i="st3"></span></div>
-    </div>
+    <ol class="flow fade"><li><b>01</b><span data-i="f1"></span></li><li><b>02</b><span data-i="f2"></span></li><li><b>03</b><span data-i="f3"></span></li><li><b>04</b><span data-i="f4"></span></li><li><b>05</b><span data-i="f5"></span></li><li><b>06</b><span data-i="f6"></span></li></ol>
   </div>
   <div class="scrollcue"></div>
 </header>
 
 <div class="marq"><div class="marq-track" id="mq"></div></div>
 
+<section id="outcomes"><div class="wrap">
+  <span class="eyebrow" data-i="ouEye">What changes in your business</span>
+  <h2 class="rv" data-i="ouH"></h2>
+  <div class="outs"><div class="out4 rv"><span>01</span><h3 data-i="o1t"></h3><p data-i="o1d"></p></div><div class="out4 rv"><span>02</span><h3 data-i="o2t"></h3><p data-i="o2d"></p></div><div class="out4 rv"><span>03</span><h3 data-i="o3t"></h3><p data-i="o3d"></p></div><div class="out4 rv"><span>04</span><h3 data-i="o4t"></h3><p data-i="o4d"></p></div></div>
+</div></section>
+
 <section id="services"><div class="wrap">
-  <span class="eyebrow" data-i="svEye">What we automate</span>
+  <span class="eyebrow" data-i="svEye">Solutions</span>
   <h2 class="rv" data-i="svH"></h2>
   <p class="lead rv" data-i="svLead"></p>
-  <div class="grid4" id="svcs"></div>
+  <div class="sols" id="svcs"></div>
 </div></section>
 
 <section id="demo"><div class="wrap">
-  <span class="eyebrow" data-i="dmEye">Live demo</span>
+  <span class="eyebrow" data-i="dmEye">See it in action</span>
   <h2 class="rv" data-i="dmH"></h2>
   <p class="lead rv" data-i="dmLead"></p>
   <div class="tabs rv" id="tabs">
@@ -289,19 +310,19 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
   </div>
   <div class="demo rv">
     <div class="phone">
-      <div class="phead"><div class="avatar" id="av">S</div><div><b id="pname">Smile Dental Clinic</b><small data-i="online">● online · AI assistant</small></div><button class="reset" id="reset" data-i="restart">↺ Restart</button></div>
+      <div class="phead"><div class="avatar" id="av">S</div><div><b id="pname">Smile Dental Clinic</b><small data-i="online">● Online now · replies instantly</small></div><button class="reset" id="reset" data-i="restart">↺ Restart</button></div>
       <div id="msgs"></div>
       <div id="choices"></div>
       <form id="ask" autocomplete="off"><input id="txt" data-ph="ph"><button type="submit" aria-label="Send">➤</button></form>
     </div>
     <aside class="panel">
-      <h4 data-i="pnH">Behind the scenes</h4>
+      <h4 data-i="pnH">Working in the background</h4>
       <p data-i="pnP"></p>
       <ul id="log"></ul>
       <div class="kpis">
         <div><b id="k1">0</b><span data-i="k1l"></span></div>
         <div><b id="k2">0</b><span data-i="k2l"></span></div>
-        <div><b data-i="k3v">0.8s</b><span data-i="k3l"></span></div>
+        <div><b id="k3">0</b><span data-i="k3l"></span></div>
       </div>
       <p class="note" data-i="note"></p>
     </aside>
@@ -309,35 +330,31 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 </div></section>
 
 <section id="process"><div class="wrap">
-  <span class="eyebrow" data-i="prEye">How we work</span>
+  <span class="eyebrow" data-i="prEye">Our approach</span>
   <h2 class="rv" data-i="prH"></h2>
+  <p class="lead rv" data-i="prLead"></p>
   <div class="process-list">
     <div class="pline"><i></i></div>
-    <div class="step" data-n="01"><h3 data-i="p1t">Audit</h3><p data-i="p1d"></p></div>
-    <div class="step" data-n="02"><h3 data-i="p2t">Build</h3><p data-i="p2d"></p></div>
-    <div class="step" data-n="03"><h3 data-i="p3t">Launch</h3><p data-i="p3d"></p></div>
-    <div class="step" data-n="04"><h3 data-i="p4t">Optimize</h3><p data-i="p4d"></p></div>
+    <div class="step" data-n="01"><h3 data-i="p1t">Understand</h3><p data-i="p1d"></p></div>
+    <div class="step" data-n="02"><h3 data-i="p2t">Design</h3><p data-i="p2d"></p></div>
+    <div class="step" data-n="03"><h3 data-i="p3t">Implement</h3><p data-i="p3d"></p></div>
+    <div class="step" data-n="04"><h3 data-i="p4t">Improve</h3><p data-i="p4d"></p></div>
   </div>
 </div></section>
 
-<section id="results" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
-  <span class="eyebrow" data-i="rsEye">The Ryselle standard</span>
-  <h2 class="rv" data-i="rsH"></h2>
-  <div class="results">
-    <div class="res rv"><b dir="ltr"><i data-count="24">0</i></b><span data-i="r1"></span></div>
-    <div class="res rv"><b dir="ltr">&lt;<i data-count="60">0</i></b><span data-i="r2"></span></div>
-    <div class="res rv"><b dir="ltr"><i data-count="0">0</i></b><span data-i="r3"></span></div>
-    <div class="res rv"><b dir="ltr"><i data-count="100">0</i></b><span data-i="r4"></span></div>
-  </div>
+<section id="standard" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+  <span class="eyebrow" data-i="stEye">The Ryselle standard</span>
+  <h2 class="rv" data-i="stH"></h2>
+  <div class="outs"><div class="out4 rv"><span>01</span><h3 data-i="q1t"></h3><p data-i="q1d"></p></div><div class="out4 rv"><span>02</span><h3 data-i="q2t"></h3><p data-i="q2d"></p></div><div class="out4 rv"><span>03</span><h3 data-i="q3t"></h3><p data-i="q3d"></p></div><div class="out4 rv"><span>04</span><h3 data-i="q4t"></h3><p data-i="q4d"></p></div></div>
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap">
-  <span class="eyebrow" data-i="ctEye">Let's talk</span>
+  <span class="eyebrow" data-i="ctEye">Start a conversation</span>
   <h2 class="rv" data-i="ctH"></h2>
   <p class="lead rv" data-i="ctLead"></p>
-  <div class="actions rv"><a href="#book" data-book class="btn gold mag" data-i="ctBtn">Schedule a call →</a></div>
+  <div class="actions rv"><a href="#book" data-book class="btn gold mag" data-i="ctBtn">Discuss your business →</a></div>
   <div class="contact rv">
-    <a class="citem js-tel" href="#"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small data-i="cCall">Call us</small><b dir="ltr" class="js-phone"></b></div></a>
+    <a class="citem js-wa" href="#" target="_blank" rel="noopener"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><small data-i="cWa">WhatsApp</small><b dir="ltr" class="js-phone"></b></div></a>
     <a class="citem js-mail" href="#"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg></span><div><small data-i="cMail">Email</small><b dir="ltr" class="js-email"></b></div></a>
   </div>
 </div></section>
@@ -353,7 +370,7 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
         <p class="lead bk-in" data-i="bkLead"></p>
         <ol class="steps2 bk-in"><li class="on" id="st-1"><b>1</b><span data-i="bkS1">Your details</span></li><li id="st-2"><b>2</b><span data-i="bkS2">Pick a time</span></li></ol>
         <div class="contact bk-in">
-          <a class="citem js-tel" href="#"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small data-i="cCall">Call us</small><b dir="ltr" class="js-phone"></b></div></a>
+          <a class="citem js-wa" href="#" target="_blank" rel="noopener"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><small data-i="cWa">WhatsApp</small><b dir="ltr" class="js-phone"></b></div></a>
           <a class="citem js-mail" href="#"><span class="ic2"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg></span><div><small data-i="cMail">Email</small><b dir="ltr" class="js-email"></b></div></a>
         </div>
       </div>
@@ -406,73 +423,148 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
   const tel='+20'+CONFIG.phone.replace(/\D/g,'').replace(/^0/,'');
   $$('.js-phone').forEach(e=>e.textContent=CONFIG.phone);
   $$('.js-email').forEach(e=>e.textContent=CONFIG.email);
-  $$('a.js-tel').forEach(a=>a.href='tel:'+tel);
+  window.WA_NUM=tel.replace('+','');
   $$('a.js-mail').forEach(a=>a.href='mailto:'+CONFIG.email);
   $('#proceed').href=CONFIG.calendar;
   if(CONFIG.logoUrl){const pre=new Image();pre.onload=()=>$$('svg.mark').forEach(s=>{const i=document.createElement('img');i.className=s.getAttribute('class');i.src=CONFIG.logoUrl;i.alt='Ryselle';s.replaceWith(i)});pre.src=CONFIG.logoUrl}
 })();
 
 const D={
-nSvc:['Services','الخدمات'],nDemo:['Live Demo','عرض تجريبي'],nProc:['Process','طريقة العمل'],nRes:['Results','النتائج'],nBook:['Schedule a call','احجز مكالمة'],
-pill:['AI automation for Kuwait &amp; the Gulf','أتمتة بالذكاء الاصطناعي للكويت والخليج'],
-h1a:['AI that runs','ذكاء اصطناعي يدير'],h1b:['your business','عملك'],h1c:['while you <em>sleep.</em>','وأنت <em>نائم.</em>'],
-hlead:['Ryselle builds WhatsApp AI agents, booking systems and lead engines for any business. Arabic and English. Replies in seconds. Live 24/7.','تبني Ryselle وكلاء ذكاء اصطناعي على واتساب وأنظمة حجز ومحركات عملاء محتملين لأي نشاط تجاري. بالعربية والإنجليزية. ردود خلال ثوانٍ. تعمل على مدار الساعة.'],
-bDemo:['Try the live demo →','جرّب العرض التجريبي ←'],bSvc:['See what we automate','اكتشف ما نقوم بأتمتته'],
-st1:['HOURS A DAY, 7 DAYS A WEEK','ساعة يومياً، 7 أيام في الأسبوع'],st2:['LEAD RESPONSE TIME','زمن الرد على العميل المحتمل'],st3:['LANGUAGES: AR + EN','لغتان: العربية + الإنجليزية'],sec:['s','ث'],
-m0:['WhatsApp AI Agents','وكلاء واتساب بالذكاء الاصطناعي'],m1:['Booking','الحجوزات'],m2:['Lead Capture','جمع العملاء المحتملين'],m3:['CRM','إدارة العملاء'],m4:['Reminders','التذكيرات'],m5:['Invoicing','الفواتير'],m6:['Analytics','التحليلات'],m7:['Any Business','لأي نشاط تجاري'],
-svEye:['What we automate','ما نقوم بأتمتته'],svH:['One system. <em>Every repetitive task</em> gone.','نظام واحد. <em>كل مهمة متكررة</em> تختفي.'],
-svLead:['Your team stops answering the same questions and chasing the same follow-ups. Ryselle handles it, and every action is logged.','يتوقف فريقك عن الإجابة على نفس الأسئلة وملاحقة نفس المتابعات. تتولى Ryselle ذلك، ويتم تسجيل كل إجراء.'],
-s0t:['AI Auto-Reply','رد آلي بالذكاء الاصطناعي'],s0d:['Instant WhatsApp and SMS replies in Arabic and English, trained on your business.','ردود فورية على واتساب والرسائل النصية بالعربية والإنجليزية، مدرّبة على نشاطك.'],
-s1t:['Appointment Booking','حجز المواعيد'],s1d:['Customers book, change and cancel themselves, synced with your calendar.','يحجز العملاء ويعدّلون ويلغون بأنفسهم، مع مزامنة تقويمك.'],
-s2t:['Customer Records','سجلات العملاء'],s2d:['Every conversation becomes a clean record in your CRM, with no manual entry.','كل محادثة تصبح سجلاً منظماً في نظام إدارة العملاء دون إدخال يدوي.'],
-s3t:['Smart Reminders','تذكيرات ذكية'],s3d:['Automatic reminders cut no-shows and bring past customers back.','تذكيرات تلقائية تقلل الغياب وتعيد العملاء السابقين.'],
-s4t:['Billing &amp; Payments','الفواتير والمدفوعات'],s4d:['Invoices and payment links sent automatically, with follow-up on unpaid ones.','إرسال الفواتير وروابط الدفع تلقائياً مع متابعة غير المسددة.'],
-s5t:['Staff Scheduling','جدولة الموظفين'],s5d:['Shifts and workloads organised around real demand.','ورديات وأعباء عمل منظمة حسب الطلب الفعلي.'],
-s6t:['Inventory','المخزون'],s6d:['Stock levels update with every order, with alerts before you run out.','يتحدث المخزون مع كل طلب مع تنبيهات قبل النفاد.'],
-s7t:['Analytics','التحليلات'],s7d:['See leads, bookings and revenue in one live dashboard.','شاهد العملاء المحتملين والحجوزات والإيرادات في لوحة واحدة مباشرة.'],
-dmEye:['Live demo','عرض تجريبي مباشر'],dmH:['Pick your industry. <em>Watch it work.</em>','اختر مجالك. <em>وشاهده يعمل.</em>'],
-dmLead:['These are three example industries. Ryselle builds the same kind of system for any business. Choose one, then talk to the AI like a real customer. Tap a suggested reply or type your own message, and the panel beside the chat shows the automations firing behind each answer.','هذه ثلاثة مجالات كأمثلة. تبني Ryselle النظام نفسه لأي نشاط تجاري. اختر واحداً ثم تحدث مع الذكاء الاصطناعي كأنك عميل حقيقي. اضغط على رد مقترح أو اكتب رسالتك، وستظهر في اللوحة بجانب المحادثة الأتمتة التي تعمل خلف كل إجابة.'],
-tabC:['Clinics','العيادات'],tabE:['Real Estate','العقارات'],tabS:['E-commerce','التجارة الإلكترونية'],
-online:['● online · AI assistant','● متصل · مساعد ذكي'],restart:['↺ Restart','↺ إعادة'],ph:['Type your own message…','اكتب رسالتك…'],
-pnH:['Behind the scenes','خلف الكواليس'],pnP:['Every reply triggers real automation: bookings, CRM records, reminders and alerts.','كل رد يشغّل أتمتة حقيقية: حجوزات وسجلات عملاء وتذكيرات وتنبيهات.'],
-k1l:['MESSAGES HANDLED','رسائل تمت معالجتها'],k2l:['TASKS AUTOMATED','مهام تمت أتمتتها'],k3l:['AVG. REPLY TIME','متوسط وقت الرد'],k3v:['0.8s','0.8 ث'],
-note:['Demo uses sample businesses, prices and availability. Your system is built around your own services, calendar and catalog.','العرض يستخدم أنشطة وأسعاراً ومواعيد تجريبية. نظامك يُبنى حول خدماتك وتقويمك وكتالوجك.'],
-prEye:['How we work','كيف نعمل'],prH:['From first call to <em>live system</em> in weeks.','من أول مكالمة إلى <em>نظام يعمل</em> خلال أسابيع.'],
-p1t:['Audit','التدقيق'],p1d:['We map where you lose time and money: missed messages, no-shows, slow follow-ups. You get a clear list of what to automate first.','نحدد أين تخسر الوقت والمال: رسائل فائتة وغياب ومتابعات بطيئة. تحصل على قائمة واضحة بما يجب أتمتته أولاً.'],
-p2t:['Build','البناء'],p2d:['We design your AI agent, booking flow and CRM pipeline around your services, tone and languages, then connect everything to your tools.','نصمم وكيل الذكاء الاصطناعي ومسار الحجز وخط إدارة العملاء حول خدماتك ونبرتك ولغاتك، ثم نربط كل شيء بأدواتك.'],
-p3t:['Launch','الإطلاق'],p3d:['We test with real conversations, train your team in an hour, and go live on WhatsApp, SMS and your website.','نختبر بمحادثات حقيقية، وندرب فريقك خلال ساعة، ثم نبدأ العمل على واتساب والرسائل النصية وموقعك.'],
-p4t:['Optimize','التحسين'],p4d:['We review conversations and analytics every month, then tune replies and flows so results keep improving.','نراجع المحادثات والتحليلات شهرياً ثم نضبط الردود والمسارات لتستمر النتائج بالتحسن.'],
-rsEye:['The Ryselle standard','معيار Ryselle'],rsH:['Built to <em>never miss</em> a customer.','مصمم كي <em>لا يفوتك</em> أي عميل.'],
-r1:['hours a day, 7 days a week','ساعة في اليوم، 7 أيام في الأسبوع'],r2:['seconds to respond to a new lead','ثانية للرد على عميل جديد'],r3:['messages left on read','رسائل متروكة دون رد'],r4:['% of actions logged and visible','% من الإجراءات مسجلة وظاهرة'],
-ctEye:["Let's talk",'لنتحدث'],ctH:['Ready to <em>rise</em> above the busywork?','جاهز لتتجاوز <em>العمل الروتيني؟</em>'],ctLead:["Book a free call and we'll show you exactly what we would automate in your business.",'احجز مكالمة مجانية وسنريك بالضبط ما الذي سنقوم بأتمتته في عملك.'],ctBtn:['Schedule a call →','احجز مكالمة ←'],
-cCall:['Call us','اتصل بنا'],cMail:['Email','البريد الإلكتروني'],
-foot:['AI automation for any business · Kuwait &amp; the Gulf','أتمتة بالذكاء الاصطناعي لأي نشاط تجاري · الكويت والخليج'],
-bBack:['← Back to home','→ العودة للرئيسية'],bkEye:['Schedule a call','احجز مكالمة'],bkH:['Tell us about <em>your business.</em>','أخبرنا عن <em>عملك.</em>'],
-bkLead:['Fill in your details, then pick a time that suits you from our calendar.','املأ بياناتك ثم اختر الوقت المناسب لك من تقويمنا.'],bkS1:['Your details','بياناتك'],bkS2:['Pick a time','اختر الوقت'],
-fName:['Full name','الاسم الكامل'],fPhone:['Phone number','رقم الهاتف'],fEmail:['Email address','البريد الإلكتروني'],fWeb:['Website URL','رابط الموقع الإلكتروني'],fNotes:['Notes','ملاحظات'],opt:['(optional)','(اختياري)'],
-phName:['Your name','اسمك'],phPhone:['+965 … or 01…','+965 … أو 01…'],phEmail:['you@company.com','you@company.com'],phWeb:['https://yourwebsite.com','https://yourwebsite.com'],phNotes:['Tell us what you would like to automate','أخبرنا بما تريد أتمتته'],
-fSub:['Continue →','متابعة ←'],dnP:['Your details are saved. Pick a time that works for you from our calendar.','تم حفظ بياناتك. اختر الوقت المناسب لك من تقويمنا.'],dnBtn:['Proceed to booking page →','المتابعة إلى صفحة الحجز ←'],dnSm:['Opens in a new tab.','يفتح في تبويب جديد.']
+"nOut":["Outcomes", "النتائج"],
+"nSvc":["Solutions", "الحلول"],
+"nDemo":["How it works", "كيف يعمل"],
+"nProc":["Approach", "منهجنا"],
+"nBook":["Schedule a call", "احجز مكالمة"],
+"pill":["Business performance partner · Kuwait &amp; the Gulf", "شريك أداء الأعمال · الكويت والخليج"],
+"h1a":["Turn missed", "حوّل الفرص"],
+"h1b":["opportunities", "الضائعة"],
+"h1c":["into <em>revenue.</em>", "إلى <em>إيرادات.</em>"],
+"hlead":["Ryselle takes the repetitive work out of running your business: replying to customers, booking appointments, following up and keeping records. You spend less on manual work and stop losing customers to slow replies.", "تزيل Ryselle العمل المتكرر من إدارة نشاطك: الرد على العملاء وحجز المواعيد والمتابعة وحفظ السجلات. فتنفق أقل على العمل اليدوي، ولا تخسر العملاء بسبب بطء الرد."],
+"bTalk":["Discuss your business →", "ناقش عملك معنا ←"],
+"bSee":["See how it works", "شاهد كيف يعمل"],
+"f1":["Enquiry received", "استلام الاستفسار"],
+"f2":["Instant reply", "رد فوري"],
+"f3":["Appointment booked", "حجز الموعد"],
+"f4":["Reminders sent", "إرسال التذكيرات"],
+"f5":["Records updated", "تحديث السجلات"],
+"f6":["Follow-up when needed", "متابعة عند الحاجة"],
+"m0":["More Revenue", "إيرادات أكثر"],
+"m1":["Lower Operating Costs", "تكاليف تشغيل أقل"],
+"m2":["More Time", "وقت أكثر"],
+"m3":["Better Customer Experience", "تجربة عملاء أفضل"],
+"ouEye":["What changes in your business", "ما الذي يتغير في عملك"],
+"ouH":["Four outcomes <em>that matter.</em>", "أربع نتائج <em>تهمّ عملك.</em>"],
+"o1t":["More revenue", "إيرادات أكثر"],
+"o1d":["Capture missed opportunities, reply to prospects sooner, recover lost leads and give every enquiry a better chance of becoming a customer.", "اغتنم الفرص الضائعة، وردّ على العملاء المحتملين أسرع، واستعد من فاتك التواصل معهم، وامنح كل استفسار فرصة أفضل ليصبح عميلاً."],
+"o2t":["Less operational cost", "تكلفة تشغيل أقل"],
+"o2d":["Cut repetitive manual work and administrative tasks, so valuable employee hours are not spent on processes that can run on their own.", "قلّل العمل اليدوي المتكرر والمهام الإدارية، حتى لا تُهدر ساعات موظفيك القيّمة على عمليات يمكن أن تعمل بمفردها."],
+"o3t":["More time", "وقت أكثر"],
+"o3d":["Free owners and teams from repetitive operations so they can focus on customers, important decisions and growth.", "حرّر أصحاب الأعمال والفرق من العمليات المتكررة ليركّزوا على العملاء والقرارات المهمة ونمو العمل."],
+"o4t":["Better customer experience", "تجربة عملاء أفضل"],
+"o4d":["Timely responses, consistent communication, convenient booking and reliable follow-up, every time.", "ردود في وقتها، وتواصل متسق، وحجز مريح، ومتابعة يمكن الاعتماد عليها في كل مرة."],
+"svEye":["Solutions", "الحلول"],
+"svH":["Built around <em>real operational problems.</em>", "مبنيّة حول <em>مشكلات تشغيلية حقيقية.</em>"],
+"svLead":["Each solution removes a specific source of lost revenue, wasted hours or customer frustration, and is fitted to the way your business already works.", "كل حل يعالج مصدراً محدداً لضياع الإيرادات أو هدر الوقت أو استياء العملاء، ويُصمَّم ليناسب طريقة عمل نشاطك الحالية."],
+"lblP":["The problem", "المشكلة"],
+"lblC":["What changes", "ما الذي يتغير"],
+"lblO":["The outcome", "النتيجة"],
+"s0t":["Lead Capture &amp; Management", "التقاط العملاء المحتملين وإدارتهم"],
+"s0p":["Enquiries arrive through WhatsApp, calls, social media and your website, and some are never recorded or answered.", "تصلك الاستفسارات عبر واتساب والمكالمات ووسائل التواصل والموقع الإلكتروني، وبعضها لا يُسجَّل ولا يُرَدّ عليه."],
+"s0c":["Every enquiry is captured in one place, with the customer’s details and what they asked for.", "يُسجَّل كل استفسار في مكان واحد مع بيانات العميل وما طلبه."],
+"s0o":["No lead gets lost, and your team always knows who to contact next.", "لا يضيع أي عميل محتمل، ويعرف فريقك دائماً بمن يتواصل بعد ذلك."],
+"s1t":["Customer Communication", "التواصل مع العملاء"],
+"s1p":["Staff spend hours answering the same questions, and customers wait when the team is busy or offline.", "يقضي الموظفون ساعات في الإجابة عن الأسئلة نفسها، وينتظر العملاء حين يكون الفريق مشغولاً أو خارج الدوام."],
+"s1c":["Customers get an immediate, accurate answer in Arabic or English at any hour, and complex cases reach your team with the full conversation.", "يحصل العميل على رد فوري ودقيق بالعربية أو الإنجليزية في أي ساعة، وتصل الحالات المعقدة إلى فريقك مع المحادثة كاملة."],
+"s1o":["Faster responses, a consistent customer experience and less time lost to repeat questions.", "ردود أسرع، وتجربة متسقة للعملاء، ووقت أقل يُهدر في الأسئلة المتكررة."],
+"s2t":["Appointment Scheduling &amp; Management", "جدولة المواعيد وإدارتها"],
+"s2p":["Booking through back-and-forth messages is slow, and double bookings and no-shows cost you revenue.", "الحجز عبر تبادل الرسائل بطيء، والمواعيد المتداخلة والغياب يكلّفانك إيرادات."],
+"s2c":["Customers choose an open time themselves, confirmations and reminders go out on their own, and your calendar stays current.", "يختار العميل وقتاً متاحاً بنفسه، وتصل التأكيدات والتذكيرات تلقائياً، ويبقى تقويمك محدّثاً."],
+"s2o":["More appointments kept, fewer gaps in your day, and nobody tied up managing the diary.", "مواعيد أكثر يتم الالتزام بها، وفراغات أقل في يومك، ولا يشغل أحد وقته بإدارة المفكرة."],
+"s3t":["Follow-Up &amp; Lead Recovery", "المتابعة واستعادة العملاء المحتملين"],
+"s3p":["Interested customers go quiet when nobody follows up, and past enquiries are never revisited.", "يصمت العملاء المهتمون إذا لم يتابعهم أحد، ولا تتم العودة إلى الاستفسارات السابقة."],
+"s3c":["Every open enquiry gets timely, relevant follow-up, and earlier contacts are brought back into the conversation.", "يحصل كل استفسار مفتوح على متابعة في وقتها ومناسبة له، ويُعاد التواصل مع من سبق التحدث معهم."],
+"s3o":["Revenue you would have missed is recovered from enquiries you already have.", "تستعيد إيرادات كانت ستضيع من استفسارات موجودة لديك أصلاً."],
+"s4t":["Sales Process Optimization", "تحسين عملية المبيعات"],
+"s4p":["Without a clear process, deals stall, handovers are missed and nobody can see where sales are being lost.", "دون عملية واضحة تتعثر الصفقات وتضيع عمليات التسليم بين الموظفين، ولا يعرف أحد أين تُفقد المبيعات."],
+"s4c":["We map your sales steps, standardise handovers and give you a clear view of every opportunity from first contact to close.", "نرسم خطوات البيع لديك، ونوحّد عمليات التسليم، ونمنحك رؤية واضحة لكل فرصة من أول تواصل حتى الإغلاق."],
+"s4o":["A repeatable sales process and clear insight into where to improve.", "عملية بيع قابلة للتكرار، ووضوح في المواضع التي يمكن تحسينها."],
+"s5t":["Administrative Workflow Management", "إدارة سير العمل الإداري"],
+"s5p":["Data entry, invoices, status updates and internal handovers consume hours that do not grow the business.", "يستهلك إدخال البيانات والفواتير وتحديث الحالات والتسليم الداخلي ساعات لا تنمّي عملك."],
+"s5c":["Routine admin tasks run on their own and records update themselves, with every step logged.", "تعمل المهام الإدارية الروتينية من تلقاء نفسها وتتحدث السجلات تلقائياً، مع تسجيل كل خطوة."],
+"s5o":["Fewer employee hours spent on paperwork and fewer errors from manual entry.", "ساعات عمل أقل على الأوراق، وأخطاء أقل بسبب الإدخال اليدوي."],
+"s6t":["Customer Retention &amp; Re-engagement", "الاحتفاظ بالعملاء وإعادة التواصل معهم"],
+"s6p":["Past customers drift away because nobody reaches out at the right moment.", "يبتعد العملاء السابقون لأن أحداً لا يتواصل معهم في اللحظة المناسبة."],
+"s6c":["Timely reminders, check-ins and return-visit prompts keep customers connected to your business.", "تذكيرات ورسائل متابعة ودعوات للعودة في وقتها تُبقي العملاء على اتصال بنشاطك."],
+"s6o":["More repeat business from customers you have already won.", "مزيد من الأعمال المتكررة من عملاء كسبتهم بالفعل."],
+"dmEye":["See it in action", "شاهده عملياً"],
+"dmH":["One enquiry. <em>Handled from start to finish.</em>", "استفسار واحد. <em>يُنجَز من البداية حتى النهاية.</em>"],
+"dmLead":["Choose an industry and follow a customer from the first message to a confirmed booking. Tap a suggested reply or type your own. The panel beside the chat shows the work happening in the background: records, reminders and follow-ups your team would otherwise handle by hand. These are example businesses; Ryselle builds the same kind of system around any business.", "اختر مجالاً وتابع العميل من أول رسالة حتى تأكيد الحجز. اضغط على رد مقترح أو اكتب رسالتك. تُظهر اللوحة بجانب المحادثة العمل الذي يجري في الخلفية: سجلات وتذكيرات ومتابعات كان فريقك سيتولاها يدوياً. هذه أنشطة تجريبية؛ وتبني Ryselle النظام نفسه حول أي نشاط تجاري."],
+"tabC":["Clinics", "العيادات"],
+"tabE":["Real Estate", "العقارات"],
+"tabS":["E-commerce", "التجارة الإلكترونية"],
+"online":["● Online now · replies instantly", "● متصل الآن · يرد فوراً"],
+"restart":["↺ Restart", "↺ إعادة"],
+"ph":["Type your own message…", "اكتب رسالتك…"],
+"pnH":["Working in the background", "يعمل في الخلفية"],
+"pnP":["Every reply sets real work in motion: bookings, customer records, reminders and alerts. This is time your team no longer spends.", "كل رد يحرّك عملاً حقيقياً: حجوزات وسجلات عملاء وتذكيرات وتنبيهات. هذا وقت لم يعد فريقك يقضيه."],
+"k1l":["MESSAGES HANDLED", "رسائل تمت معالجتها"],
+"k2l":["TASKS DONE FOR YOU", "مهام أُنجزت عنك"],
+"k3l":["OPPORTUNITIES CAPTURED", "فرص تم اقتناصها"],
+"note":["Demo uses sample businesses, prices and availability. Your system is built around your own services, calendar and catalog.", "العرض يستخدم أنشطة وأسعاراً ومواعيد تجريبية. نظامك يُبنى حول خدماتك وتقويمك وكتالوجك."],
+"prEye":["Our approach", "منهجنا"],
+"prH":["A clear path from <em>first conversation</em> to better results.", "مسار واضح من <em>أول حوار</em> إلى نتائج أفضل."],
+"prLead":["You will always know what we are doing, why we are doing it, and what it is delivering.", "ستعرف دائماً ما الذي نفعله ولماذا، وما الذي يحققه لك."],
+"p1t":["Understand", "الفهم"],
+"p1d":["We identify the inefficiencies, missed opportunities and unnecessary costs in how your business runs today.", "نحدد أوجه القصور والفرص الضائعة والتكاليف غير الضرورية في طريقة عمل نشاطك اليوم."],
+"p2t":["Design", "التصميم"],
+"p2d":["We design a system around your actual workflow and goals, not a one-size-fits-all template.", "نصمم نظاماً حول سير عملك الفعلي وأهدافك، لا قالباً واحداً يناسب الجميع."],
+"p3t":["Implement", "التنفيذ"],
+"p3d":["We integrate it into your existing operations with minimal disruption, and make sure your team is comfortable using it.", "ندمجه في عملياتك الحالية بأقل قدر من التعطيل، ونتأكد من أن فريقك مرتاح في استخدامه."],
+"p4t":["Improve", "التحسين"],
+"p4d":["We monitor performance, report what we find, and keep improving efficiency and results over time.", "نتابع الأداء ونطلعك على ما نجده، ونواصل تحسين الكفاءة والنتائج مع الوقت."],
+"stEye":["The Ryselle standard", "معيار Ryselle"],
+"stH":["Built around your business, <em>accountable</em> for the results.", "مبنيّ حول نشاطك، <em>ومسؤول</em> عن النتائج."],
+"q1t":["Built around your business", "مبنيّ حول نشاطك"],
+"q1d":["No templates. Every system is designed around your services, your workflow and your customers, in Arabic and English.", "لا قوالب جاهزة. يُصمَّم كل نظام حول خدماتك وطريقة عملك وعملائك، بالعربية والإنجليزية."],
+"q2t":["Works with what you use today", "يعمل مع ما تستخدمه اليوم"],
+"q2d":["We connect to your existing calendar, messaging and records, so your team keeps working the way it already does.", "نربط الحل بتقويمك ورسائلك وسجلاتك الحالية، فيواصل فريقك العمل بالطريقة المعتادة."],
+"q3t":["Reliable implementation", "تنفيذ يمكن الاعتماد عليه"],
+"q3d":["We test real scenarios before launch and stay close to you after it.", "نختبر سيناريوهات حقيقية قبل الإطلاق، ونبقى إلى جانبك بعده."],
+"q4t":["Reviewed and improved", "مراجعة وتحسين مستمران"],
+"q4d":["We review performance regularly and show you where results can improve. Any figure we report is measured from your own business.", "نراجع الأداء بانتظام ونوضح لك أين يمكن تحسين النتائج. وكل رقم نعرضه يُقاس من عملك أنت."],
+"ctEye":["Start a conversation", "لنبدأ الحديث"],
+"ctH":["Ready to run a <em>better business?</em>", "جاهز لإدارة <em>عمل أفضل؟</em>"],
+"ctLead":["Book a free call. We will look at how your business runs today and show you where time, money and customers are being lost.", "احجز مكالمة مجانية. سنراجع كيف يعمل نشاطك اليوم ونوضح لك أين يضيع الوقت والمال والعملاء."],
+"ctBtn":["Discuss your business →", "ناقش عملك معنا ←"],
+"cWa":["WhatsApp", "واتساب"],
+"cMail":["Email", "البريد الإلكتروني"],
+"foot":["Business performance partner · Kuwait &amp; the Gulf", "شريك أداء الأعمال · الكويت والخليج"],
+"bBack":["← Back to home", "→ العودة للرئيسية"],
+"bkEye":["Schedule a call", "احجز مكالمة"],
+"bkH":["Tell us about <em>your business.</em>", "أخبرنا عن <em>عملك.</em>"],
+"bkLead":["Fill in your details, then pick a time that suits you from our calendar.", "املأ بياناتك ثم اختر الوقت المناسب لك من تقويمنا."],
+"bkS1":["Your details", "بياناتك"],
+"bkS2":["Pick a time", "اختر الوقت"],
+"fName":["Full name", "الاسم الكامل"],
+"fPhone":["Phone number", "رقم الهاتف"],
+"fEmail":["Email address", "البريد الإلكتروني"],
+"fWeb":["Website URL", "رابط الموقع الإلكتروني"],
+"fNotes":["Notes", "ملاحظات"],
+"opt":["(optional)", "(اختياري)"],
+"phName":["Your name", "اسمك"],
+"phPhone":["+965 … or 01…", "+965 … أو 01…"],
+"phEmail":["you@company.com", "you@company.com"],
+"phWeb":["https://yourwebsite.com", "https://yourwebsite.com"],
+"phNotes":["Tell us what takes up most of your team’s time", "أخبرنا ما الذي يستهلك معظم وقت فريقك"],
+"fSub":["Continue →", "متابعة ←"],
+"dnP":["Your details are saved. Pick a time that works for you from our calendar.", "تم حفظ بياناتك. اختر الوقت المناسب لك من تقويمنا."],
+"dnBtn":["Proceed to booking page →", "المتابعة إلى صفحة الحجز ←"],
+"dnSm":["Opens in a new tab.", "يفتح في تبويب جديد."]
 };
 const DICT={en:{},ar:{}};for(const k in D){DICT.en[k]=D[k][0];DICT.ar[k]=D[k][1]}
 
-const IC={chat:'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z',cal:'M7 3v4M17 3v4M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z',users:'M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM20 19v-1.5a3.5 3.5 0 0 0-2.5-3.3M15.5 4.2a3.5 3.5 0 0 1 0 6.6',bell:'M18 16v-5a6 6 0 1 0-12 0v5l-2 2h16l-2-2zM10 21h4',chart:'M4 20V10M10 20V4M16 20v-8M22 20H2',card:'M3 6h18v12H3zM3 10h18',box:'M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8',clock:'M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z'};
-['chat','cal','users','bell','card','clock','box','chart'].forEach((ic,i)=>{$('#svcs').insertAdjacentHTML('beforeend',`<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="${IC[ic]}"/></svg></div><h3 data-i="s${i}t"></h3><p data-i="s${i}d"></p></div>`)});
-$('#mq').innerHTML=Array.from({length:4},()=>[0,1,2,3,4,5,6,7].map(n=>`<span data-i="m${n}"></span><span>✦</span>`).join('')).join('');
-
-(function(){
-  const c=$('#bg'),x=c.getContext('2d');let w,h,d,pts=[],m={x:-9999,y:-9999},on=true;
-  function size(){const r=c.parentElement.getBoundingClientRect();if(!r.width)return;d=Math.min(devicePixelRatio||1,2);w=c.width=r.width*d;h=c.height=r.height*d;c.style.width=r.width+'px';c.style.height=r.height+'px';const n=Math.round(Math.min(90,r.width/14));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.4*d,vy:(Math.random()-.5)*.4*d,r:(Math.random()*1.5+.6)*d,red:Math.random()<.28}))}
-  size();addEventListener('resize',size);
-  c.parentElement.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();m.x=(e.clientX-r.left)*d;m.y=(e.clientY-r.top)*d});
-  c.parentElement.addEventListener('mouseleave',()=>{m.x=m.y=-9999});
-  new IntersectionObserver(e=>on=e[0].isIntersecting).observe(c);
-  (function loop(){requestAnimationFrame(loop);if(!on||reduce||!w)return;x.clearRect(0,0,w,h);const L=130*d;
-    for(let i=0;i<pts.length;i++){const p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
-      const dx=p.x-m.x,dy=p.y-m.y,dd=Math.hypot(dx,dy);if(dd<160*d){p.x+=dx/dd*1.6;p.y+=dy/dd*1.6}
-      x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fillStyle=p.red?'rgba(179,38,50,.8)':'rgba(212,175,55,.75)';x.fill();
-      for(let j=i+1;j<pts.length;j++){const q=pts[j],l=Math.hypot(p.x-q.x,p.y-q.y);if(l<L){x.strokeStyle='rgba(212,175,55,'+(.22*(1-l/L))+')';x.lineWidth=d*.7;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}}
-  })();
-})();
+for(let i=0;i<7;i++){$('#svcs').insertAdjacentHTML('beforeend',`<div class="sol rv"><h3><i>0${i+1}</i><span data-i="s${i}t"></span></h3><div><small data-i="lblP"></small><p data-i="s${i}p"></p></div><div><small data-i="lblC"></small><p data-i="s${i}c"></p></div><div class="res-o"><small data-i="lblO"></small><p data-i="s${i}o"></p></div></div>`)}
+$('#mq').innerHTML=Array.from({length:6},()=>[0,1,2,3].map(n=>`<span data-i="m${n}"></span><span>✦</span>`).join('')).join('');
 
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const KWD=n=>lang==='ar'?Math.round(n).toLocaleString('en-US')+' د.ك':'KWD '+Math.round(n).toLocaleString('en-US');
@@ -502,14 +594,15 @@ const NAMES={clinic:['Smile Dental Clinic','عيادة سمايل للأسنان
 const F={
 clinic:{kw:[[/book|appoint|schedul|clean|check.?up|dentist|slot|موعد|حجز|احجز|تنظيف/i,'treat'],[/price|cost|how much|whiten|سعر|كم|تبييض|تكلفة/i,'price'],[/hour|open|where|locat|address|time|ساعات|موقع|عنوان|وين|أين|متى/i,'hours'],[/pain|ache|hurt|urgent|emergen|ألم|وجع|طارئ/i,'urgent'],[/human|person|reception|staff|موظف|استقبال|شخص/i,'human']],
  nodes:{
-  menu:{say:()=>[T("Hello! 👋 Welcome to Smile Dental Clinic. I'm the clinic's AI assistant, available 24/7. How can I help you today?","مرحباً! 👋 أهلاً بك في عيادة سمايل للأسنان. أنا المساعد الذكي للعيادة ومتاح على مدار الساعة. كيف يمكنني مساعدتك اليوم؟")],choices:CL},
+  menu:{say:()=>[T("Hello! 👋 Welcome to Smile Dental Clinic. How can we help you today?","مرحباً! 👋 أهلاً بك في عيادة سمايل للأسنان. كيف يمكننا مساعدتك اليوم؟")],choices:CL},
   home:{say:()=>[T("Of course. What else can I help you with?","بالتأكيد. بماذا يمكنني مساعدتك أيضاً؟")],choices:CL},
-  treat:{intent:()=>T('Book appointment','حجز موعد'),say:()=>[T("Happy to help! What would you like to book?","يسعدني ذلك! ما الذي تود حجزه؟")],choices:()=>['Cleaning & check-up','Teeth whitening','Braces consultation','Root canal / pain check'].map(k=>({t:N(k),go:'day',set:{treatment:k}}))},
+  treat:{intent:()=>T('Book appointment','حجز موعد'),log:()=>[T('Enquiry saved to customer records','تم حفظ الاستفسار في سجلات العملاء')],say:()=>[T("Happy to help! What would you like to book?","يسعدني ذلك! ما الذي تود حجزه؟")],choices:()=>['Cleaning & check-up','Teeth whitening','Braces consultation','Root canal / pain check'].map(k=>({t:N(k),go:'day',set:{treatment:k}}))},
   day:{say:s=>[T(`${s.treatment}, noted. Which day suits you?`,`${N(s.treatment)}، تم. أي يوم يناسبك؟`)],choices:()=>['Tomorrow','Tuesday','Wednesday'].map(k=>({t:N(k),go:'time',set:{day:k}}))},
   time:{log:()=>[T('Calendar checked: 3 free slots found','تم فحص التقويم: 3 مواعيد متاحة')],say:s=>[T(`Here is what is open ${s.day==='Tomorrow'?'tomorrow':'on '+s.day}. Which time works?`,`هذه المواعيد المتاحة ${s.day==='Tomorrow'?'غداً':'يوم '+N(s.day)}. أي وقت يناسبك؟`)],choices:()=>['10:00 AM','1:30 PM','6:00 PM'].map(k=>({t:N(k),go:'confirm',set:{time:k}}))},
-  confirm:{log:()=>[T('Appointment created in calendar','تم إنشاء الموعد في التقويم'),T('Patient record created','تم إنشاء ملف المريض'),T('Reminders scheduled (24h + 2h)','تمت جدولة التذكيرات (قبل 24 ساعة وقبل ساعتين)'),T('Confirmation sent on WhatsApp','تم إرسال التأكيد عبر واتساب')],
+  confirm:{win:1,log:()=>[T('Appointment created in calendar','تم إنشاء الموعد في التقويم'),T('Customer record created','تم إنشاء ملف العميل'),T('Reminders scheduled (24h + 2h)','تمت جدولة التذكيرات (قبل 24 ساعة وقبل ساعتين)'),T('Confirmation sent on WhatsApp','تم إرسال التأكيد عبر واتساب'),T('Follow-up scheduled after the visit','تمت جدولة المتابعة بعد الزيارة')],
    say:s=>[T("You're booked! Here are your details:","تم حجز موعدك! هذه تفاصيله:"),mini(T('Appointment','الموعد'),[[T('Treatment','العلاج'),N(s.treatment)],[T('Day','اليوم'),N(s.day)],[T('Time','الوقت'),N(s.time)],[T('Doctor','الطبيبة'),T('Dr. Hessa','د. حصة')]],T('Confirmed','مؤكد')),T("A confirmation is on its way to your WhatsApp. I'll remind you 24 hours and 2 hours before.","التأكيد في طريقه إلى واتساب الخاص بك. سأذكّرك قبل 24 ساعة وقبل ساعتين.")],
-   choices:()=>[{t:T('Change the time','تغيير الوقت'),go:'day'},{t:T("That's all, thank you!",'هذا كل شيء، شكراً!'),go:'bye'}]},
+   choices:()=>[{t:T('What happens next?','ماذا يحدث بعد ذلك؟'),go:'next'},{t:T('Change the time','تغيير الوقت'),go:'day'},{t:T("That's all, thank you!",'هذا كل شيء، شكراً!'),go:'bye'}]},
+  next:{log:()=>[T('Follow-up sequence scheduled','تمت جدولة سلسلة المتابعة'),T('Staff alerted only if action is needed','لا يُنبَّه الموظفون إلا عند الحاجة لإجراء')],say:()=>[T("Here is everything that happens next, without anyone on our team having to remember it:","هذا كل ما سيحدث بعد ذلك، دون أن يضطر أحد من فريقنا إلى تذكّره:"),mini(T('Follow-up','المتابعة'),[[T('Now','الآن'),T('Confirmation sent','إرسال التأكيد')],[T('24 hours before','قبل 24 ساعة'),T('Reminder sent','إرسال تذكير')],[T('2 hours before','قبل ساعتين'),T('Reminder with directions','تذكير مع الموقع')],[T('If you miss it','عند التغيّب'),T('Offer to rebook','عرض إعادة الحجز')],[T('After the visit','بعد الزيارة'),T('Check-in message','رسالة متابعة')]],T('Scheduled','مجدول'))],choices:()=>[{t:T("That's all, thank you!",'هذا كل شيء، شكراً!'),go:'bye'},{t:T('Change the time','تغيير الوقت'),go:'day'}]},
   bye:{say:()=>[T("You're welcome. See you soon, and keep smiling! 😁","عفواً. نراك قريباً، ودمتَ مبتسماً! 😁")],choices:()=>[{t:T('Start a new conversation','بدء محادثة جديدة'),go:'menu'}]},
   price:{intent:()=>T('Price enquiry','استفسار عن الأسعار'),log:()=>[T('Price list sent','تم إرسال قائمة الأسعار')],say:()=>[T("Teeth whitening starts from KWD 60 for an in-office session of about 60 minutes.","يبدأ تبييض الأسنان من 60 د.ك لجلسة في العيادة مدتها نحو 60 دقيقة."),mini(T('Treatment prices','أسعار العلاجات'),[[N('Cleaning & check-up'),KWD(15)],[N('Teeth whitening'),T('from ','من ')+KWD(60)],[N('Braces consultation'),T('Free','مجاناً')],[T('Root canal consult','استشارة علاج العصب'),KWD(10)]])],choices:()=>[{t:T('Book teeth whitening','احجز تبييض الأسنان'),go:'day',set:{treatment:'Teeth whitening'}},back()]},
   hours:{intent:()=>T('Hours & location','الساعات والموقع'),log:()=>[T('Location pin sent','تم إرسال موقع العيادة')],say:()=>[T("We're open Sunday to Thursday 9 AM – 9 PM, and Saturday 10 AM – 4 PM. Closed on Fridays.","نعمل من الأحد إلى الخميس من 9 ص إلى 9 م، والسبت من 10 ص إلى 4 م. الجمعة إجازة."),T("📍 We're in Salmiya, Kuwait. I've sent the Google Maps pin to your phone.","📍 نحن في السالمية، الكويت. أرسلت موقعنا على خرائط جوجل إلى هاتفك.")],choices:()=>[{t:T('Book an appointment','احجز موعداً'),go:'treat'},back()]},
@@ -518,12 +611,12 @@ clinic:{kw:[[/book|appoint|schedul|clean|check.?up|dentist|slot|موعد|حجز|
  }},
 estate:{kw:[[/value|worth|valuat|evaluat|قيمة|تقييم|يسوى|كم سعر/i,'valArea'],[/photo|picture|image|gallery|pics|صور/i,'gallery'],[/rent|إيجار|ايجار|استئجار/i,'rentBudget'],[/buy|sale|apartment|villa|show|listing|شقة|شقق|فيلا|بيع|شراء|للبيع/i,'listings'],[/view|visit|tour|معاينة|زيارة/i,'visit'],[/agent|human|person|وسيط|موظف/i,'agent']],
  nodes:{
-  menu:{say:()=>[T("Hi! 👋 I'm the AI assistant at Gulf Heights Realty. Are you looking to buy, rent, or find out what your property is worth?","مرحباً! 👋 أنا المساعد الذكي في غلف هايتس العقارية. هل تبحث عن شراء أو إيجار، أم تريد معرفة قيمة عقارك؟")],choices:ES},
+  menu:{say:()=>[T("Hi! 👋 Welcome to Gulf Heights Realty. Are you looking to buy, rent, or find out what your property is worth?","مرحباً! 👋 أهلاً بك في غلف هايتس العقارية. هل تبحث عن شراء أو إيجار، أم تريد معرفة قيمة عقارك؟")],choices:ES},
   home:{say:()=>[T("Sure. What else would you like to do?","بالتأكيد. ماذا تود أن تفعل أيضاً؟")],choices:ES},
   valArea:{intent:()=>T('Property valuation','تقييم عقار'),say:()=>[T("I can estimate that in seconds. Which area is your property in?","يمكنني تقدير ذلك خلال ثوانٍ. في أي منطقة يقع عقارك؟")],choices:()=>Object.keys(AREA).map(k=>({t:N(k),go:'valType',set:{area:k}}))},
   valType:{say:s=>[T(`${s.area}, great. What type of property is it?`,`${N(s.area)}، ممتاز. ما نوع العقار؟`)],choices:()=>Object.keys(TYPE).map(k=>({t:N(k),go:'valResult',set:{ptype:k}}))},
-  valResult:{log:()=>[T('Recent sales in the area analysed','تم تحليل المبيعات الأخيرة في المنطقة'),T('Valuation estimate generated','تم إنشاء تقدير القيمة'),T('Lead saved to CRM','تم حفظ العميل المحتمل في النظام')],
-   say:s=>{const e=AREA[s.area]*TYPE[s.ptype];return[T("Here is your instant estimate:","هذا تقديرك الفوري:"),mini(T('Property valuation','تقييم العقار'),[[T('Property','العقار'),`${N(s.ptype)}${T(', ','، ')}${N(s.area)}`],[T('Estimated value','القيمة التقديرية'),`${KWD(e*.92)} – ${KWD(e*1.08)}`],[T('Comparable sales used','مبيعات مقارنة'),'12'],[T('Confidence','مستوى الثقة'),T('High','عالٍ')]],T('Instant','فوري')),T("This is an automated estimate. A free on-site valuation gives you an exact figure.","هذا تقدير آلي. التقييم المجاني في الموقع يعطيك رقماً دقيقاً.")]},
+  valResult:{log:()=>[T('Recent sales in the area analysed','تم تحليل المبيعات الأخيرة في المنطقة'),T('Valuation estimate generated','تم إنشاء تقدير القيمة'),T('Lead saved to customer records','تم حفظ العميل المحتمل في سجلات العملاء')],
+   say:s=>{const e=AREA[s.area]*TYPE[s.ptype];return[T("Here is your instant estimate:","هذا تقديرك الفوري:"),mini(T('Property valuation','تقييم العقار'),[[T('Property','العقار'),`${N(s.ptype)}${T(', ','، ')}${N(s.area)}`],[T('Estimated value','القيمة التقديرية'),`${KWD(e*.92)} – ${KWD(e*1.08)}`],[T('Comparable sales used','مبيعات مقارنة'),'12'],[T('Confidence','مستوى الثقة'),T('High','عالٍ')]],T('Instant','فوري')),T("This is an instant estimate. A free on-site valuation gives you an exact figure.","هذا تقدير فوري. التقييم المجاني في الموقع يعطيك رقماً دقيقاً.")]},
    choices:()=>[{t:T('Show photos of similar properties','أرني صوراً لعقارات مشابهة'),go:'gallery'},{t:T('Book a free valuation visit','احجز زيارة تقييم مجانية'),go:'visit'},back()]},
   listings:{intent:()=>T('Property search','البحث عن عقار'),log:()=>[T('Matching listings found: 3','تم العثور على 3 عقارات مطابقة'),T('Top match sent','تم إرسال أفضل خيار')],say:()=>[T("I found a great match for you:","وجدت لك خياراً ممتازاً:"),{prop:{title:T('Sea-view 3BR Apartment','شقة 3 غرف بإطلالة بحرية'),meta:T('Salmiya · 168 m² · Ready to move in','السالمية · 168 م² · جاهزة للسكن'),price:KWD(185000)}}],choices:()=>[{t:T('Send me the photos','أرسل لي الصور'),go:'gallery'},{t:T('What are the price & payment terms?','ما السعر وشروط الدفع؟'),go:'terms'},{t:T('Book a viewing','احجز معاينة'),go:'visit'}]},
   gallery:{log:()=>[T('Photo album sent via WhatsApp','تم إرسال ألبوم الصور عبر واتساب')],say:()=>[T("Here are some photos:","هذه بعض الصور:"),{gallery:true}],choices:()=>[{t:T('What are the price & payment terms?','ما السعر وشروط الدفع؟'),go:'terms'},{t:T('Book a viewing','احجز معاينة'),go:'visit'},back()]},
@@ -531,19 +624,19 @@ estate:{kw:[[/value|worth|valuat|evaluat|قيمة|تقييم|يسوى|كم سع�
   rentBudget:{intent:()=>T('Rental search','البحث عن إيجار'),say:()=>[T("Happy to help you find a place to rent. What's your monthly budget?","يسعدني مساعدتك في إيجاد مكان للإيجار. ما ميزانيتك الشهرية؟")],choices:()=>Object.keys(RENT).map(k=>({t:N(k),go:'rentResult',set:{budget:k}}))},
   rentResult:{log:()=>[T('Rental matches found: 3','تم العثور على 3 خيارات للإيجار')],say:s=>[T("I found 3 options in your budget. Here is the top match:","وجدت 3 خيارات ضمن ميزانيتك. هذا أفضلها:"),{prop:{title:N(RENT[s.budget][0]),meta:T('Furnished option available','خيار مفروش متاح'),price:KWD(RENT[s.budget][1])+T(' / month',' / شهر')}}],choices:()=>[{t:T('Send me the photos','أرسل لي الصور'),go:'gallery'},{t:T('Book a viewing','احجز معاينة'),go:'visit'}]},
   visit:{say:()=>[T("When would you like to view it?","متى تود المعاينة؟")],choices:()=>['Today evening','Tomorrow','This weekend'].map(k=>({t:N(k),go:'lead',set:{vday:k}}))},
-  lead:{log:()=>[T('Lead qualified in under 60 seconds','تم تأهيل العميل خلال أقل من 60 ثانية'),T('Added to CRM','تمت الإضافة إلى نظام العملاء'),T('Viewing booked, agent notified','تم حجز المعاينة وإبلاغ الوسيط'),T('Follow-up sequence started','بدأت سلسلة المتابعة')],
+  lead:{win:1,log:()=>[T('Lead qualified and recorded','تم تأهيل العميل وتسجيله'),T('Added to customer records','تمت الإضافة إلى سجلات العملاء'),T('Viewing booked, agent notified','تم حجز المعاينة وإبلاغ الوسيط'),T('Follow-up sequence started','بدأت سلسلة المتابعة')],
    say:s=>[T("Your viewing is booked!","تم حجز معاينتك!"),mini(T('Viewing confirmed','تأكيد المعاينة'),[[T('When','الموعد'),N(s.vday)],[T('Agent','الوسيط'),T('Fahad Al-Rashid','فهد الراشد')],[T('Interest','الاهتمام'),T('Sea-view 3BR, Salmiya','شقة 3 غرف بإطلالة بحرية، السالمية')],[T('Lead status','حالة العميل'),T('Hot lead','عميل مهتم جداً')]],T('Confirmed','مؤكد')),T("Fahad has been notified and will meet you there. I'll send the location pin 1 hour before.","تم إبلاغ فهد وسيقابلك هناك. سأرسل موقع العقار قبل ساعة.")],
    choices:()=>[{t:T('Start over','ابدأ من جديد'),go:'menu'}]},
   agent:{log:()=>[T('Conversation handed to a human agent','تم تحويل المحادثة إلى وسيط'),T('Lead summary sent to agent','تم إرسال ملخص العميل للوسيط')],say:()=>[T("I'm connecting you with one of our agents now. I've shared everything we discussed so you won't need to repeat yourself.","أحوّلك الآن إلى أحد وسطائنا. شاركت معه كل ما تحدثنا عنه حتى لا تكرر كلامك.")],choices:()=>[back()]}
  }},
 ecom:{kw:[[/return|refund|exchange|إرجاع|ارجاع|استرجاع|استبدال/i,'return'],[/track|where|status|deliver|parcel|تتبع|أين|وين|توصيل|شحنة/i,'track'],[/offer|discount|promo|sale|code|deal|عرض|عروض|خصم|كود/i,'offers'],[/order|buy|want|product|shop|catalog|طلب|اطلب|منتج|شراء|تسوق/i,'catalog']],
  nodes:{
-  menu:{say:()=>[T("Welcome to Noor Store! ✨ I'm your AI shopping assistant. I can take your order, track a delivery, or help with returns.","أهلاً بك في متجر نور! ✨ أنا مساعد التسوق الذكي. يمكنني تسجيل طلبك أو تتبع التوصيل أو مساعدتك في الإرجاع.")],choices:EC},
+  menu:{say:()=>[T("Welcome to Noor Store! ✨ We can take your order, track a delivery or help with a return.","أهلاً بك في متجر نور! ✨ يمكننا تسجيل طلبك أو تتبع التوصيل أو مساعدتك في الإرجاع.")],choices:EC},
   home:{say:()=>[T("Sure. What else can I do for you?","بالتأكيد. ماذا يمكنني أن أفعل لك أيضاً؟")],choices:EC},
   catalog:{intent:()=>T('New order','طلب جديد'),say:()=>[T("Here are today's bestsellers. Which one would you like?","هذه المنتجات الأكثر مبيعاً اليوم. أيها تريد؟"),{products:true}],choices:()=>Object.keys(PRICE).map(k=>({t:N(k),go:'opt',set:{product:k}}))},
   opt:{say:s=>[T(`${s.product}, great choice! Which option would you like?`,`${N(s.product)}، اختيار رائع! أي خيار تفضّل؟`)],choices:s=>Object.keys(PRICE[s.product]).map(k=>({t:N(k),go:'pay',set:{opt:k}}))},
   pay:{say:s=>[T(`${s.product} (${s.opt}) is ${KWD(PRICE[s.product][s.opt])}. How would you like to pay?`,`${N(s.product)} (${N(s.opt)}) بسعر ${KWD(PRICE[s.product][s.opt])}. كيف تود الدفع؟`)],choices:()=>['KNET','Credit card','Cash on delivery'].map(k=>({t:N(k),go:'order',set:{pay:k}}))},
-  order:{log:()=>[T('Order created in store system','تم إنشاء الطلب في نظام المتجر'),T('Stock updated automatically','تم تحديث المخزون تلقائياً'),T('Invoice sent on WhatsApp','تم إرسال الفاتورة عبر واتساب'),T('Courier booking requested','تم طلب شركة التوصيل')],
+  order:{win:1,log:()=>[T('Order created in store system','تم إنشاء الطلب في نظام المتجر'),T('Stock updated automatically','تم تحديث المخزون تلقائياً'),T('Invoice sent on WhatsApp','تم إرسال الفاتورة عبر واتساب'),T('Courier booking requested','تم طلب شركة التوصيل')],
    say:s=>{const p=PRICE[s.product][s.opt];s.oid='NS-'+(20000+Math.floor(Math.random()*9000));return[T("Order confirmed! 🎉","تم تأكيد طلبك! 🎉"),mini(T('Order ','الطلب ')+s.oid,[[T('Item','المنتج'),`${N(s.product)} (${N(s.opt)})`],[T('Delivery','التوصيل'),KWD3(1.5)],[T('Total','الإجمالي'),KWD3(p+1.5)],[T('Payment','الدفع'),N(s.pay)],[T('Arrives','الوصول'),T('Within 2 days','خلال يومين')]],T('Paid','مدفوع')),s.pay==='Cash on delivery'?T("You'll pay the courier when it arrives.","ستدفع للمندوب عند الاستلام."):T("A secure payment link and your invoice are on the way.","رابط دفع آمن وفاتورتك في الطريق إليك.")]},
    choices:()=>[{t:T('Track my order','تتبع طلبي'),go:'track'},{t:T('Add another item','أضف منتجاً آخر'),go:'catalog'},{t:T("That's all, thanks!",'هذا كل شيء، شكراً!'),go:'bye'}]},
   bye:{say:()=>[T("Thank you for shopping with Noor Store! 💛","شكراً لتسوقك من متجر نور! 💛")],choices:()=>[{t:T('Start a new conversation','بدء محادثة جديدة'),go:'menu'}]},
@@ -555,8 +648,8 @@ ecom:{kw:[[/return|refund|exchange|إرجاع|ارجاع|استرجاع|استب
 };
 
 const msgs=$('#msgs'),chs=$('#choices'),logEl=$('#log');
-let cur='clinic',S={},token=0,busy=false,lastCh=[],nMsg=0,nTask=0,started=false;
-function bump(){$('#k1').textContent=nMsg;$('#k2').textContent=nTask}
+let cur='clinic',S={},token=0,busy=false,lastCh=[],nMsg=0,nTask=0,nWin=0,started=false;
+function bump(){$('#k1').textContent=nMsg;$('#k2').textContent=nTask;$('#k3').textContent=nWin}
 function scrollDown(){msgs.scrollTo({top:msgs.scrollHeight,behavior:'smooth'})}
 function addLog(t,type='ok'){const li=document.createElement('li');li.className=type;li.innerHTML=`<time>${new Date().toLocaleTimeString('en-GB')}</time><span>${t}</span>`;logEl.prepend(li);while(logEl.children.length>8)logEl.lastChild.remove();if(type==='ok'){nTask++;bump()}}
 function bubble(cls,html){const b=document.createElement('div');b.className='b '+cls;b.innerHTML=html;msgs.appendChild(b);scrollDown();return b}
@@ -572,12 +665,13 @@ function showChoices(list){lastCh=list;chs.innerHTML='';list.forEach((c,i)=>{con
 async function run(id){
   const my=++token;busy=true;chs.innerHTML='';
   const node=F[cur].nodes[id];if(!node){busy=false;return}
-  if(node.intent)addLog(T('Intent detected: ','تم تحديد النية: ')+node.intent(),'in');
+  if(node.intent)addLog(T('New enquiry: ','استفسار جديد: ')+node.intent(),'in');
   for(const it of node.say(S)){
     await typing();if(my!==token)return;
     if(typeof it==='string')bubble('bot',it);else bubble('bot card-b',cardHTML(it));
     nMsg++;bump();
   }
+  if(node.win){nWin++;bump()}
   if(node.log){for(const l of node.log(S)){await wait(380);if(my!==token)return;addLog(l)}}
   if(my!==token)return;
   showChoices(node.choices(S));busy=false;
@@ -596,7 +690,7 @@ $('#ask button').addEventListener('click',async e=>{
   if(hit){run(hit[1])}else{busy=true;chs.innerHTML='';const my=token;await typing();if(my!==token)return;bubble('bot',T("I can help with the options below. Tap one, or tell me a bit more about what you need.","يمكنني مساعدتك بالخيارات أدناه. اختر واحداً أو أخبرني أكثر عمّا تحتاجه."));nMsg++;bump();showChoices(lastCh);busy=false}
 });
 function start(k){
-  cur=k;S={};token++;busy=false;msgs.innerHTML='';logEl.innerHTML='';chs.innerHTML='';nMsg=0;nTask=0;bump();
+  cur=k;S={};token++;busy=false;msgs.innerHTML='';logEl.innerHTML='';chs.innerHTML='';nMsg=0;nTask=0;nWin=0;bump();
   const n=NAMES[k];$('#pname').textContent=lang==='ar'?n[1]:n[0];$('#av').textContent=lang==='ar'?n[3]:n[2];
   $$('.tab').forEach(t=>t.classList.toggle('on',t.dataset.k===k));
   run('menu');
@@ -611,7 +705,8 @@ function applyLang(){
   $$('[data-i]').forEach(el=>{const v=DICT[lang][el.dataset.i];if(v!=null)el.innerHTML=v});
   $$('[data-ph]').forEach(el=>el.placeholder=DICT[lang][el.dataset.ph]);
   $('#lang').textContent=lang==='ar'?'EN':'عربي';$('#lang').setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل إلى العربية');
-  document.title=lang==='ar'?'Ryselle — أتمتة بالذكاء الاصطناعي لأي نشاط تجاري':'Ryselle — AI Automation for Any Business';
+  document.title=lang==='ar'?'Ryselle — شريك أداء الأعمال':'Ryselle — Business Performance Partner';
+  $$('a.js-wa').forEach(a=>a.href='https://wa.me/'+window.WA_NUM+'?text='+encodeURIComponent(T('Hello Ryselle, I would like to discuss my business.','مرحباً Ryselle، أودّ مناقشة عملي.')));
   const n=NAMES[cur];$('#pname').textContent=lang==='ar'?n[1]:n[0];$('#av').textContent=lang==='ar'?n[3]:n[2];
   if(thxName)$('#thx').textContent=lang==='ar'?`شكراً لك، ${thxName}!`:`Thank you, ${thxName}!`;
 }
@@ -636,7 +731,7 @@ document.addEventListener('click',e=>{
 });
 $$('#leadForm input').forEach(i=>i.addEventListener('keydown',k=>{if(k.key==='Enter'){k.preventDefault();$('#sub').click()}}));
 $('#sub').addEventListener('click',async ev=>{
-  ev.preventDefault();const fd=new FormData($('#leadForm')),d={name:(fd.get('name')||'').trim(),phone:(fd.get('phone')||'').trim(),email:(fd.get('email')||'').trim(),website:(fd.get('website')||'').trim(),notes:(fd.get('notes')||'').trim(),source:'arise-website'};
+  ev.preventDefault();const fd=new FormData($('#leadForm')),d={name:(fd.get('name')||'').trim(),phone:(fd.get('phone')||'').trim(),email:(fd.get('email')||'').trim(),website:(fd.get('website')||'').trim(),notes:(fd.get('notes')||'').trim(),source:'ryselle-website'};
   const err=$('#err');
   if(!d.name||!d.phone||!d.email){err.textContent=T('Please fill in your name, phone number and email.','يرجى إدخال الاسم ورقم الهاتف والبريد الإلكتروني.');return}
   if(!/^\S+@\S+\.\S+$/.test(d.email)){err.textContent=T('Please enter a valid email address.','يرجى إدخال بريد إلكتروني صحيح.');return}
@@ -671,14 +766,10 @@ if(location.hash==='#book')setTimeout(()=>showPage('book'),50);
    .set('.loader',{display:'none'});
   gsap.to('.progress',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.2}});
   ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{if(s.scroll()>0)gsap.to('nav.top',{yPercent:s.direction===1&&s.scroll()>260?-100:0,duration:.4,overwrite:'auto'})}});
-  gsap.to('.orb1',{yPercent:60,scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.to('.orb2',{yPercent:-40,scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
   gsap.to('.hero .content',{yPercent:-10,opacity:.15,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
   gsap.set('.rv',{opacity:0,y:50});
   ScrollTrigger.batch('.rv',{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,stagger:.1,duration:.9,ease:'power3.out'})});
   $$('[data-count]').forEach(el=>{const end=+el.dataset.count;ScrollTrigger.create({trigger:el,start:'top 95%',once:true,onEnter:()=>{const o={v:0};gsap.to(o,{v:end,duration:2,ease:'power2.out',delay:el.closest('.hero')?1.8:0,onUpdate:()=>el.textContent=Math.round(o.v)})}})});
-  const CH='!<>-_/[]{}=+*^?#';
-  $$('#home .eyebrow').forEach(el=>{ScrollTrigger.create({trigger:el,start:'top 92%',once:true,onEnter:()=>{const t=DICT[lang][el.dataset.i]||el.textContent;if(lang==='ar'){el.textContent=t;return}const o={p:0};gsap.to(o,{p:1,duration:1.1,ease:'none',onUpdate:()=>{const n=Math.floor(o.p*t.length);el.textContent=t.slice(0,n)+[...t.slice(n)].map(c=>c===' '?' ':CH[Math.random()*CH.length|0]).join('')},onComplete:()=>el.textContent=DICT[lang][el.dataset.i]||t})}})});
   const mq=gsap.to('#mq',{xPercent:-50,repeat:-1,duration:34,ease:'none'});
   ScrollTrigger.create({onUpdate:s=>mq.timeScale(1+Math.min(Math.abs(s.getVelocity())/260,7))});
   gsap.ticker.add(()=>{const t=mq.timeScale();if(t>1)mq.timeScale(Math.max(1,t*.94))});
