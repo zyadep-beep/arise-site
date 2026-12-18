@@ -224,9 +224,9 @@ html[lang=ar] .eyebrow,html[lang=ar] .fld label,html[lang=ar] .panel h4{text-tra
 html[lang=ar] .choice:hover{transform:translateX(-4px)}
 html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var(--sans);font-weight:700}
 
-.flow{display:flex;flex-wrap:wrap;list-style:none;margin-top:72px;padding-top:24px;border-top:1px solid var(--line);max-width:960px}
-.flow li{flex:1 1 140px;position:relative;padding-inline-end:18px;margin-bottom:14px;font-size:14px}
-.flow li:before{content:"";position:absolute;top:-29px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 20px;list-style:none;margin-top:72px;max-width:1040px}
+.flow li{position:relative;padding-top:24px;border-top:1px solid var(--line);font-size:14px;line-height:1.4}
+.flow li:before{content:"";position:absolute;top:-5px;inset-inline-start:0;width:9px;height:9px;border-radius:50%;background:var(--gold)}
 .flow li b{display:block;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:600;margin-bottom:6px}
 .flow li span{color:var(--ink)}
 .outs{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:64px}
@@ -257,8 +257,8 @@ body.hascur .step:not(.on) h3,body.hascur .step:not(.on) p{transform:translateX(
 html[lang=ar] body.hascur .step:not(.on) h3,html[lang=ar] body.hascur .step:not(.on) p{transform:translateX(-26px)}
 .step.on:before{animation:stepPop .7s}
 @keyframes stepPop{0%{transform:scale(.6)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
-@media(max-width:980px){.outs{grid-template-columns:repeat(2,1fr)}.sol{grid-template-columns:1fr;gap:18px;padding:30px 0}}
-@media(max-width:560px){.outs{grid-template-columns:1fr;gap:30px}.flow{margin-top:56px}}
+@media(max-width:980px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.outs{grid-template-columns:repeat(2,1fr)}.sol{grid-template-columns:1fr;gap:18px;padding:30px 0}}
+@media(max-width:560px){.outs{grid-template-columns:1fr;gap:30px}.flow{margin-top:56px;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:980px){.grid4,.results{grid-template-columns:repeat(2,1fr)}.demo,.bk-grid{grid-template-columns:1fr}.bk-grid{gap:36px}.panel{position:static}.links{display:none}}
 @media(max-width:560px){section{padding:84px 0}.grid4,.results{grid-template-columns:1fr}.phone{height:640px}.stats{gap:30px}.kpis b{font-size:22px}.logo .wm{font-size:1.1em}nav.top .logo .wm{max-width:96px;overflow:hidden}.bk-card{padding:24px}.langbtn{padding:8px 14px;min-width:52px}nav.top .btn{padding:9px 14px;font-size:13px}.navr{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -380,7 +380,7 @@ html[lang=ar] body.hascur .step:not(.on) h3,html[lang=ar] body.hascur .step:not(
 </div>
 
 <main id="bookpage">
-  <section class="bk"><div class="wrap">
+  <section class="bk"><canvas class="net snet"></canvas><div class="orb so1"></div><div class="orb so2"></div><div class="wrap">
     <a href="#top" class="back bk-in" data-i="bBack">← Back to home</a>
     <div class="bk-grid">
       <div>
@@ -748,16 +748,16 @@ function applyLang(){
 $('#lang').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';applyLang();dispatchEvent(new Event('resize'));if(started)start(cur);if(hasG)setTimeout(()=>ScrollTrigger.refresh(),50)});
 applyLang();
 
-let page='home';
+let page='home',homeY=0;try{history.scrollRestoration='manual'}catch(e){}
 function resetBook(){$('#leadForm').style.display='';$('#done').style.display='none';$('#err').textContent='';$('#sub').disabled=false;$('#st-1').classList.add('on');$('#st-2').classList.remove('on');thxName=''}
-function showPage(p){
-  if(p===page)return;page=p;const book=p==='book',hide=$(book?'#home':'#bookpage'),show=$(book?'#bookpage':'#home');
-  const swap=()=>{hide.style.display='none';show.style.display='block';window.scrollTo(0,0);dispatchEvent(new Event('resize'));
+function showPage(p,pop){
+  if(p===page)return;if(page==='home')homeY=window.scrollY;page=p;const book=p==='book',hide=$(book?'#home':'#bookpage'),show=$(book?'#bookpage':'#home');
+  const swap=()=>{hide.style.display='none';show.style.display='block';window.scrollTo({top:(!book&&pop)?homeY:0,behavior:'instant'});dispatchEvent(new Event('resize'));
     if(hasG&&!reduce){ScrollTrigger.refresh();gsap.fromTo(show,{opacity:0},{opacity:1,duration:.5,clearProps:'opacity'});if(book)gsap.from('.bk-in',{y:36,opacity:0,stagger:.09,duration:.8,ease:'power3.out',delay:.1,clearProps:'all'})}
     else{show.style.opacity=1}};
   if(book)resetBook();
   if(hasG&&!reduce)gsap.to(hide,{opacity:0,duration:.25,onComplete:swap});else swap();
-  try{history.replaceState(null,'',book?'#book':'#top')}catch(e){}
+  if(!pop){try{history.pushState({p:p},'',book?'#book':'#top')}catch(e){}}
 }
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');if(!a)return;
@@ -784,7 +784,8 @@ $('#sub').addEventListener('click',async ev=>{
   const reveal=()=>{form.style.display='none';done.style.display='block';if(hasG&&!reduce)gsap.from('#done > *',{y:24,opacity:0,stagger:.1,duration:.7,ease:'power3.out',clearProps:'all'})};
   if(hasG&&!reduce)gsap.to(form,{opacity:0,y:-10,duration:.3,onComplete:()=>{reveal();gsap.set(form,{clearProps:'all'});form.style.display='none'}});else reveal();
 });
-if(location.hash==='#book')setTimeout(()=>showPage('book'),50);
+if(location.hash==='#book')setTimeout(()=>showPage('book',true),50);
+addEventListener('popstate',()=>showPage(location.hash==='#book'?'book':'home',true));
 
 (function(){
   if(!hasG||reduce){$('.loader').remove();return}
