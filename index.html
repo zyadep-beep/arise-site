@@ -230,12 +230,14 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 .flow li b{display:block;color:var(--gold);font-size:12px;letter-spacing:.16em;font-weight:600;margin-bottom:6px}
 .flow li span{color:var(--ink)}
 .outs{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:64px}
-.out4{border-top:1px solid var(--gold);padding-top:26px}
+.out4{position:relative;border-top:1px solid var(--line);padding-top:26px}
+.out4:before,.sol:before{content:"";position:absolute;top:-1px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(var(--ln,1));transform-origin:0 50%}
+html[lang=ar] .out4:before,html[lang=ar] .sol:before{transform-origin:100% 50%}
 .out4>span{display:block;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-bottom:18px}
 .out4 h3{font-size:24px;line-height:1.2;margin-bottom:12px}
 .out4 p{color:var(--mut);font-size:15px}
 .sols{margin-top:64px;border-bottom:1px solid var(--line)}
-.sol{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:36px;padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.sol{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:36px;padding:36px 0;border-top:1px solid var(--line);align-items:start}
 .sol h3{font-size:22px;line-height:1.25;display:flex;gap:16px;align-items:baseline}
 .sol h3 i{font-style:normal;font-size:12px;letter-spacing:.16em;color:var(--gold);font-weight:600}
 .sol small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
@@ -244,6 +246,17 @@ html[lang=ar] .stat b,html[lang=ar] .res b,html[lang=ar] .kpis b{font-family:var
 html[lang=ar] .sol small{text-transform:none}
 .hero .lead{max-width:680px}
 .ic2 svg.wa{fill:#25D366;stroke:none}
+.fx{overflow:hidden}
+.fx>.wrap{position:relative;z-index:1}
+canvas.snet{position:absolute;inset:0;z-index:0;opacity:.6}
+.so1{width:420px;height:420px;background:rgba(212,175,55,.14);top:-120px;right:-120px;animation:drift 16s ease-in-out infinite}
+.so2{width:380px;height:380px;background:rgba(140,29,38,.26);bottom:-120px;left:-120px;animation:drift 20s ease-in-out infinite reverse}
+@keyframes drift{50%{transform:translate(40px,-30px)}}
+.step h3,.step p{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+body.hascur .step:not(.on) h3,body.hascur .step:not(.on) p{transform:translateX(26px)}
+html[lang=ar] body.hascur .step:not(.on) h3,html[lang=ar] body.hascur .step:not(.on) p{transform:translateX(-26px)}
+.step.on:before{animation:stepPop .7s}
+@keyframes stepPop{0%{transform:scale(.6)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
 @media(max-width:980px){.outs{grid-template-columns:repeat(2,1fr)}.sol{grid-template-columns:1fr;gap:18px;padding:30px 0}}
 @media(max-width:560px){.outs{grid-template-columns:1fr;gap:30px}.flow{margin-top:56px}}
 @media(max-width:980px){.grid4,.results{grid-template-columns:repeat(2,1fr)}.demo,.bk-grid{grid-template-columns:1fr}.bk-grid{gap:36px}.panel{position:static}.links{display:none}}
@@ -272,7 +285,7 @@ html[lang=ar] .sol small{text-transform:none}
 
 <div id="home">
 <header class="hero" id="top">
-  <canvas id="bg"></canvas><div class="orb orb1"></div><div class="orb orb2"></div>
+  <canvas id="bg" class="net"></canvas><div class="orb orb1"></div><div class="orb orb2"></div>
   <div class="wrap content">
     <span class="pill fade" data-i="pill">Business performance partner · Kuwait &amp; the Gulf</span>
     <h1>
@@ -292,13 +305,13 @@ html[lang=ar] .sol small{text-transform:none}
 
 <div class="marq"><div class="marq-track" id="mq"></div></div>
 
-<section id="outcomes"><div class="wrap">
+<section id="outcomes" class="fx"><canvas class="net snet"></canvas><div class="orb so1"></div><div class="orb so2"></div><div class="wrap">
   <span class="eyebrow" data-i="ouEye">What changes in your business</span>
   <h2 class="rv" data-i="ouH"></h2>
-  <div class="outs"><div class="out4 rv"><span>01</span><h3 data-i="o1t"></h3><p data-i="o1d"></p></div><div class="out4 rv"><span>02</span><h3 data-i="o2t"></h3><p data-i="o2d"></p></div><div class="out4 rv"><span>03</span><h3 data-i="o3t"></h3><p data-i="o3d"></p></div><div class="out4 rv"><span>04</span><h3 data-i="o4t"></h3><p data-i="o4d"></p></div></div>
+  <div class="outs"><div class="out4"><span>01</span><h3 data-i="o1t"></h3><p data-i="o1d"></p></div><div class="out4"><span>02</span><h3 data-i="o2t"></h3><p data-i="o2d"></p></div><div class="out4"><span>03</span><h3 data-i="o3t"></h3><p data-i="o3d"></p></div><div class="out4"><span>04</span><h3 data-i="o4t"></h3><p data-i="o4d"></p></div></div>
 </div></section>
 
-<section id="services"><div class="wrap">
+<section id="services" class="fx"><canvas class="net snet"></canvas><div class="orb so1"></div><div class="orb so2"></div><div class="wrap">
   <span class="eyebrow" data-i="svEye">Solutions</span>
   <h2 class="rv" data-i="svH"></h2>
   <p class="lead rv" data-i="svLead"></p>
@@ -335,7 +348,7 @@ html[lang=ar] .sol small{text-transform:none}
   </div>
 </div></section>
 
-<section id="process"><div class="wrap">
+<section id="process" class="fx"><canvas class="net snet"></canvas><div class="orb so1"></div><div class="orb so2"></div><div class="wrap">
   <span class="eyebrow" data-i="prEye">Our approach</span>
   <h2 class="rv" data-i="prH"></h2>
   <p class="lead rv" data-i="prLead"></p>
@@ -348,10 +361,10 @@ html[lang=ar] .sol small{text-transform:none}
   </div>
 </div></section>
 
-<section id="standard" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+<section id="standard" class="fx" style="background:var(--bg2);border-block:1px solid var(--line)"><canvas class="net snet"></canvas><div class="orb so1"></div><div class="orb so2"></div><div class="wrap">
   <span class="eyebrow" data-i="stEye">The Ryselle standard</span>
   <h2 class="rv" data-i="stH"></h2>
-  <div class="outs"><div class="out4 rv"><span>01</span><h3 data-i="q1t"></h3><p data-i="q1d"></p></div><div class="out4 rv"><span>02</span><h3 data-i="q2t"></h3><p data-i="q2d"></p></div><div class="out4 rv"><span>03</span><h3 data-i="q3t"></h3><p data-i="q3d"></p></div><div class="out4 rv"><span>04</span><h3 data-i="q4t"></h3><p data-i="q4d"></p></div></div>
+  <div class="outs"><div class="out4"><span>01</span><h3 data-i="q1t"></h3><p data-i="q1d"></p></div><div class="out4"><span>02</span><h3 data-i="q2t"></h3><p data-i="q2d"></p></div><div class="out4"><span>03</span><h3 data-i="q3t"></h3><p data-i="q3d"></p></div><div class="out4"><span>04</span><h3 data-i="q4t"></h3><p data-i="q4d"></p></div></div>
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap">
@@ -569,12 +582,12 @@ const D={
 };
 const DICT={en:{},ar:{}};for(const k in D){DICT.en[k]=D[k][0];DICT.ar[k]=D[k][1]}
 
-for(let i=0;i<7;i++){$('#svcs').insertAdjacentHTML('beforeend',`<div class="sol rv"><h3><i>0${i+1}</i><span data-i="s${i}t"></span></h3><div><small data-i="lblP"></small><p data-i="s${i}p"></p></div><div><small data-i="lblC"></small><p data-i="s${i}c"></p></div><div class="res-o"><small data-i="lblO"></small><p data-i="s${i}o"></p></div></div>`)}
+for(let i=0;i<7;i++){$('#svcs').insertAdjacentHTML('beforeend',`<div class="sol"><h3><i>0${i+1}</i><span data-i="s${i}t"></span></h3><div><small data-i="lblP"></small><p data-i="s${i}p"></p></div><div><small data-i="lblC"></small><p data-i="s${i}c"></p></div><div class="res-o"><small data-i="lblO"></small><p data-i="s${i}o"></p></div></div>`)}
 $('#mq').innerHTML=Array.from({length:6},()=>[0,1,2,3].map(n=>`<span data-i="m${n}"></span><span>✦</span>`).join('')).join('');
 
-(function(){
-  const c=$('#bg'),x=c.getContext('2d');let w,h,d,pts=[],m={x:-9999,y:-9999},on=true;
-  function size(){const r=c.parentElement.getBoundingClientRect();if(!r.width)return;d=Math.min(devicePixelRatio||1,2);w=c.width=r.width*d;h=c.height=r.height*d;c.style.width=r.width+'px';c.style.height=r.height+'px';const n=Math.round(Math.min(90,r.width/14));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.4*d,vy:(Math.random()-.5)*.4*d,r:(Math.random()*1.5+.6)*d,red:Math.random()<.28}))}
+function net(c,dens){
+  const x=c.getContext('2d');let w,h,d,pts=[],m={x:-9999,y:-9999},on=true;
+  function size(){const r=c.parentElement.getBoundingClientRect();if(!r.width)return;d=Math.min(devicePixelRatio||1,2);w=c.width=r.width*d;h=c.height=r.height*d;c.style.width=r.width+'px';c.style.height=r.height+'px';const n=Math.round(Math.min(90,r.width/14)*dens);pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.4*d,vy:(Math.random()-.5)*.4*d,r:(Math.random()*1.5+.6)*d,red:Math.random()<.28}))}
   size();addEventListener('resize',size);
   c.parentElement.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();m.x=(e.clientX-r.left)*d;m.y=(e.clientY-r.top)*d});
   c.parentElement.addEventListener('mouseleave',()=>{m.x=m.y=-9999});
@@ -585,7 +598,8 @@ $('#mq').innerHTML=Array.from({length:6},()=>[0,1,2,3].map(n=>`<span data-i="m${
       x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fillStyle=p.red?'rgba(179,38,50,.8)':'rgba(212,175,55,.75)';x.fill();
       for(let j=i+1;j<pts.length;j++){const q=pts[j],l=Math.hypot(p.x-q.x,p.y-q.y);if(l<L){x.strokeStyle='rgba(212,175,55,'+(.22*(1-l/L))+')';x.lineWidth=d*.7;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}}
   })();
-})();
+}
+$$('canvas.net').forEach(c=>net(c,c.id==='bg'?1:.5));
 
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const KWD=n=>lang==='ar'?Math.round(n).toLocaleString('en-US')+' د.ك':'KWD '+Math.round(n).toLocaleString('en-US');
@@ -731,7 +745,7 @@ function applyLang(){
   const n=NAMES[cur];$('#pname').textContent=lang==='ar'?n[1]:n[0];$('#av').textContent=lang==='ar'?n[3]:n[2];
   if(thxName)$('#thx').textContent=lang==='ar'?`شكراً لك، ${thxName}!`:`Thank you, ${thxName}!`;
 }
-$('#lang').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';applyLang();if(started)start(cur);if(hasG)setTimeout(()=>ScrollTrigger.refresh(),50)});
+$('#lang').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';applyLang();dispatchEvent(new Event('resize'));if(started)start(cur);if(hasG)setTimeout(()=>ScrollTrigger.refresh(),50)});
 applyLang();
 
 let page='home';
@@ -792,6 +806,17 @@ if(location.hash==='#book')setTimeout(()=>showPage('book'),50);
   gsap.to('.hero .content',{yPercent:-10,opacity:.15,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
   gsap.set('.rv',{opacity:0,y:50});
   ScrollTrigger.batch('.rv',{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,stagger:.1,duration:.9,ease:'power3.out'})});
+  $$('#outcomes,#standard').forEach(sec=>{
+    const items=$$('.out4',sec);
+    items.forEach(it=>{gsap.set(it,{'--ln':0});gsap.set(it.children,{opacity:0,y:28})});
+    const tl=gsap.timeline({scrollTrigger:{trigger:sec,start:'top 45%',end:'bottom 80%',scrub:.8}});
+    items.forEach((it,k)=>{tl.to(it,{'--ln':1,duration:.6,ease:'none'},k).to(it.children,{opacity:1,y:0,duration:.8,stagger:.12,ease:'power2.out'},k+.1)});
+  });
+  $$('.sol').forEach(r=>{
+    const kids=[...r.children];
+    gsap.set(r,{'--ln':0});gsap.set(kids,{opacity:0,y:30});
+    gsap.timeline({scrollTrigger:{trigger:r,start:'top 85%',once:true}}).to(r,{'--ln':1,duration:.9,ease:'power2.out'}).to(kids,{opacity:1,y:0,duration:.7,stagger:.12,ease:'power3.out'},.15);
+  });
   $$('[data-count]').forEach(el=>{const end=+el.dataset.count;ScrollTrigger.create({trigger:el,start:'top 95%',once:true,onEnter:()=>{const o={v:0};gsap.to(o,{v:end,duration:2,ease:'power2.out',delay:el.closest('.hero')?1.8:0,onUpdate:()=>el.textContent=Math.round(o.v)})}})});
   const mq=gsap.to('#mq',{xPercent:-50,repeat:-1,duration:34,ease:'none'});
   ScrollTrigger.create({onUpdate:s=>mq.timeScale(1+Math.min(Math.abs(s.getVelocity())/260,7))});
